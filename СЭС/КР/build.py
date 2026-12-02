@@ -7,7 +7,7 @@ def build_time_flow_circuits_without_diodes(
     # Ввод
 
     input_filename_csv = "Симуляции схем/Анализ имеющихся решений/Схема с интегратором/Результаты симуляции/схема без диодов.csv"
-    out_filename = "images/built/временная диаграмма интегратора без диодов.svg"
+    out_filename = "пояснительная записка/images/built/временная диаграмма интегратора без диодов.svg"
 
     time, signals = graph.load_time_and_signals_from_csv(input_filename_csv, {
         'V(/U_int_in)',
@@ -48,7 +48,7 @@ def build_time_flow_circuits_with_diodes(
     # Ввод
 
     input_filename_csv = "Симуляции схем/Анализ имеющихся решений/Схема с интегратором/Результаты симуляции/схема с диодами.csv"
-    out_filename = "images/built/временная диаграмма интегратора с диодами.svg"
+    out_filename = "пояснительная записка/images/built/временная диаграмма интегратора с диодами.svg"
 
     time, signals = graph.load_time_and_signals_from_csv(input_filename_csv, {
         'V(/U_int_in)',
