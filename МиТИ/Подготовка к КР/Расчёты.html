@@ -1171,79 +1171,67 @@
         }
         document.oncontextmenu = function () { contextMenu = true; };
         document.onmousedown = function () { contextMenu = false; };
-    </script><p> Расчёты второй КР. </p>
+    </script><p> Расчёты КР. </p>
 <p> Кулманаков И.В. </p>
+<p> Вариант 1 </p>
 <p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3> Задача 1 </h3>
+<p>Случайная погрешность измерения напряжения распределена по нормальному закону. При обработке результатов измерений получены следующие оценки погрешности: систематическая погрешность U_сист= +20 мВ, СКП S_U=20 мВ. Определить вероятность того, что результат измерения отличается от истинного значения не более чем на ΔU =±60мВ. </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<img src="задача1.jpg"/> 
+<p>&nbsp;</p>
+<h3> Задача 2 </h3>
+<p>&nbsp;</p>
+<p>При диагностировании топливной системы автомобиля результаты расхода топлива составили: 8,0; 9,0; 8,5; 8,8; 7,5; 9,8; 8,2; 8,0 л/100 км. Систематические погрешности отсутствуют. Определить результат измерения для доверительной вероятности Рд=0,9. </p>
 <h3> Дано: </h3>
 <p>&nbsp;</p>
-<p>Доверительная вероятность <span class="eq"><var>p</var> = 0,95</span></p>
+<p>Доверительная вероятность <span class="eq"><var>p</var> = 0,9</span></p>
+<p> Расход (не знаю какой буквой обозначается, пусть будет f): </p>
+<p><span class="eq"><var><span class="vec">⃗</span>f</var> = <span class="b0">[</span>8; 9; 8,5; 8,8; 7,5; 9,8; 8,2; 8<span class="b0">]</span> = <b class="b0">[</b>8  9  8,5  8,8  7,5  9,8  8,2  8<b class="b0">]</b></span> л/100км </p>
 <p>&nbsp;</p>
-<p><span class="eq"><var><span class="vec">⃗</span>f</var> = <span class="b0">[</span>430; 430; 430; 430,1; 429,8; 430; 429,9; 430,2; 430,1; 428,6; 429,5; 429,9; 430,5<span class="b0">]</span> = <b class="b0">[</b>430  430  430  430,1  429,8  430  429,9  430,2  430,1  428,6  429,5  429,9  430,5<b class="b0">]</b></span></p>
-<p>&nbsp;</p>
-<p> Предоставить результат f = ( f_изм ± Δf) </p>
+<p> Предоставить результат f = ( f_изм ± Δf) л/100км </p>
 <p>&nbsp;</p>
 <h3> Решение </h3>
 <p>&nbsp;</p>
 <p> Отсортировать элементы чтобы было жить проще </p>
-<p><span class="eq"><var><span class="vec">⃗</span>f</var> = <b>sort</b> ( <var><span class="vec">⃗</span>f</var> )  = <b class="b0">[</b>428,6  429,5  429,8  429,9  429,9  430  430  430  430  430,1  430,1  430,2  430,5<b class="b0">]</b></span></p>
+<p><span class="eq"><var><span class="vec">⃗</span>f</var> = <b>sort</b> ( <var><span class="vec">⃗</span>f</var> )  = <b class="b0">[</b>7,5  8  8  8,2  8,5  8,8  9  9,8<b class="b0">]</b></span></p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <h3> Итерация 1 </h3>
-<p><span class="eq"><var>n</var> = <b>size</b> ( <var><span class="vec">⃗</span>f</var> )  = 13</span></p>
-<p><span class="eq"><var>f</var><sub>ср</sub> = <span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>f</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var></span> = <span class="dvc">5588,6<span class="dvl"></span>13</span> = 429,892308</span></p>
+<p><span class="eq"><var>n</var> = <b>size</b> ( <var><span class="vec">⃗</span>f</var> )  = 8</span></p>
+<p><span class="eq"><var>f</var><sub>ср</sub> = <span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>f</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var></span> = <span class="dvc">67,8<span class="dvl"></span>8</span> = 8,475</span></p>
 <p>&nbsp;</p>
-<p><span class="eq"><var><span class="vec">⃗</span>отклонение</var> = <var><span class="vec">⃗</span>f</var> − <var>f</var><sub>ср</sub> = <var><span class="vec">⃗</span>f</var> − 429,892308 = <b class="b0">[</b>-1,292308  -0,3923077  -0,09230769  0,007692308  0,007692308  0,1076923  0,1076923  0,1076923  0,1076923  0,2076923  0,2076923  0,3076923  0,6076923<b class="b0">]</b></span></p>
-<p><span class="eq"><var><span class="vec">⃗</span>квадратОтклонения</var> = <var><span class="vec">⃗</span>отклонение</var><sup><small class="nth">⊙</small> 2</sup> = <b class="b0">[</b>1,670059  0,1539053  0,00852071  5,91716×10<sup>-5</sup>  5,91716×10<sup>-5</sup>  0,01159763  0,01159763  0,01159763  0,01159763  0,04313609  0,04313609  0,09467456  0,3692899<b class="b0">]</b></span></p>
-<p>&nbsp;</p>
-<p> Чтобы жизнь была проще, в виде таблицы: </p>
-<table border="1px" style="border-collapse: collapse; text-align: center;">  <tr>    <th>f</th>    <th>f<sub>i</sub> - f<sub>ср</sub></th>    <th>(f<sub>i</sub> - f<sub>ср</sub>)²</th>  </tr>  <tr>    <td>428.6</td>    <td>-1.292308</td>    <td>1.670059</td>  </tr>  <tr>    <td>429.5</td>    <td>-0.392308</td>    <td>0.153905</td>  </tr>  <tr>    <td>429.8</td>    <td>-0.092308</td>    <td>0.008521</td>  </tr>  <tr>    <td>429.9</td>    <td>0.007692</td>    <td>5.9E-05</td>  </tr>  <tr>    <td>429.9</td>    <td>0.007692</td>    <td>5.9E-05</td>  </tr>  <tr>    <td>430</td>    <td>0.107692</td>    <td>0.011598</td>  </tr>  <tr>    <td>430</td>    <td>0.107692</td>    <td>0.011598</td>  </tr>  <tr>    <td>430</td>    <td>0.107692</td>    <td>0.011598</td>  </tr>  <tr>    <td>430</td>    <td>0.107692</td>    <td>0.011598</td>  </tr>  <tr>    <td>430.1</td>    <td>0.207692</td>    <td>0.043136</td>  </tr>  <tr>    <td>430.1</td>    <td>0.207692</td>    <td>0.043136</td>  </tr>  <tr>    <td>430.2</td>    <td>0.307692</td>    <td>0.094675</td>  </tr>  <tr>    <td>430.5</td>    <td>0.607692</td>    <td>0.36929</td>  </tr></table><p>&nbsp;</p>
-<p><span class="eq"><var>S</var> = &emsp;&thinsp;<span class="o2"><span class="r2"></span><span class="dvc down"><span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>квадратОтклонения</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var> − 1</span></span></span> = &ensp;&ensp;<span class="o1"><span class="r1"></span><span class="dvc">2,429231<span class="dvl"></span>13 − 1</span></span> = 0,4499288</span></p>
-<p>&nbsp;</p>
-<p><span class="eq"><var>максимальноеОтклонение</var> = <b>max</b> ( <b class="b0">|</b>&hairsp;<var><span class="vec">⃗</span>отклонение</var>&hairsp;<b class="b0">|</b> )  = 1,292308</span></p>
-<p><span class="eq"><var>β</var><sub>изм</sub> = <span class="dvc"><var>максимальноеОтклонение</var><span class="dvl"></span><var>S</var></span> = <span class="dvc">1,292308<span class="dvl"></span>0,4499288</span> = 2,87225</span></p>
-<p><span class="eq"><var>q</var> = 1 − <var>p</var> = 1 − 0,95 = 5 <i>%</i></span></p>
-<p>&nbsp;</p>
-<p>Для <span class="eq"><var>q</var> = 5 <i>%</i></span> и <span class="eq"><var>n</var> = 13</span> согласно таблице "Значения допускаемых нормированных отклонений" будет  <span class="eq"><var>β</var> = 2,563</span></p>
-<p>&nbsp;</p>
-<p>Т.к. <span class="eq"><var>β</var><sub>изм</sub> &gt; <var>β</var> = 2,87225 &gt; 2,563 = 1</span> => в выборке есть грубая ошибка, которую необходимо исключить и провести ещё одну итерацию. </p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<h3> Итерация 2 </h3>
-<p><span class="eq"><var><span class="vec">⃗</span>f</var> = <b>sort</b> ( <span class="b0">[</span>430; 430; 430; 430,1; 429,8; 430; 429,9; 430,2; 430,1; 429,5; 429,9; 430,5<span class="b0">]</span> )  = <b class="b0">[</b>429,5  429,8  429,9  429,9  430  430  430  430  430,1  430,1  430,2  430,5<b class="b0">]</b></span></p>
-<p>&nbsp;</p>
-<p><span class="eq"><var>n</var> = <b>size</b> ( <var><span class="vec">⃗</span>f</var> )  = 12</span></p>
-<p><span class="eq"><var>f</var><sub>ср</sub> = <span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>f</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var></span> = <span class="dvc">5160<span class="dvl"></span>12</span> = 430</span></p>
-<p>&nbsp;</p>
-<p><span class="eq"><var><span class="vec">⃗</span>отклонение</var> = <var><span class="vec">⃗</span>f</var> − <var>f</var><sub>ср</sub> = <var><span class="vec">⃗</span>f</var> − 430 = <b class="b0">[</b>-0,5  -0,2  -0,1  -0,1  0  0  0  0  0,1  0,1  0,2  0,5<b class="b0">]</b></span></p>
-<p><span class="eq"><var><span class="vec">⃗</span>квадратОтклонения</var> = <var><span class="vec">⃗</span>отклонение</var><sup><small class="nth">⊙</small> 2</sup> = <b class="b0">[</b>0,25  0,04  0,01  0,01  0  0  0  0  0,01  0,01  0,04  0,25<b class="b0">]</b></span></p>
+<p><span class="eq"><var><span class="vec">⃗</span>отклонение</var> = <var><span class="vec">⃗</span>f</var> − <var>f</var><sub>ср</sub> = <var><span class="vec">⃗</span>f</var> − 8,475 = <b class="b0">[</b>-0,975  -0,475  -0,475  -0,275  0,025  0,325  0,525  1,325<b class="b0">]</b></span></p>
+<p><span class="eq"><var><span class="vec">⃗</span>квадратОтклонения</var> = <var><span class="vec">⃗</span>отклонение</var><sup><small class="nth">⊙</small> 2</sup> = <b class="b0">[</b>0,950625  0,225625  0,225625  0,075625  0,000625  0,105625  0,275625  1,755625<b class="b0">]</b></span></p>
 <p>&nbsp;</p>
 <p> Чтобы жизнь была проще, в виде таблицы: </p>
-<table border="1px" style="border-collapse: collapse; text-align: center;">  <tr>    <th>f</th>    <th>f<sub>i</sub> - f<sub>ср</sub></th>    <th>(f<sub>i</sub> - f<sub>ср</sub>)²</th>  </tr>  <tr>    <td>429.5</td>    <td>-0.5</td>    <td>0.25</td>  </tr>  <tr>    <td>429.8</td>    <td>-0.2</td>    <td>0.04</td>  </tr>  <tr>    <td>429.9</td>    <td>-0.1</td>    <td>0.01</td>  </tr>  <tr>    <td>429.9</td>    <td>-0.1</td>    <td>0.01</td>  </tr>  <tr>    <td>430</td>    <td>0</td>    <td>0</td>  </tr>  <tr>    <td>430</td>    <td>0</td>    <td>0</td>  </tr>  <tr>    <td>430</td>    <td>0</td>    <td>0</td>  </tr>  <tr>    <td>430</td>    <td>0</td>    <td>0</td>  </tr>  <tr>    <td>430.1</td>    <td>0.1</td>    <td>0.01</td>  </tr>  <tr>    <td>430.1</td>    <td>0.1</td>    <td>0.01</td>  </tr>  <tr>    <td>430.2</td>    <td>0.2</td>    <td>0.04</td>  </tr>  <tr>    <td>430.5</td>    <td>0.5</td>    <td>0.25</td>  </tr></table><p>&nbsp;</p>
-<p><span class="eq"><var>S</var> = &emsp;&thinsp;<span class="o2"><span class="r2"></span><span class="dvc down"><span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>квадратОтклонения</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var> − 1</span></span></span> = &ensp;&ensp;<span class="o1"><span class="r1"></span><span class="dvc">0,62<span class="dvl"></span>12 − 1</span></span> = 0,2374103</span></p>
+<table border="1px" style="border-collapse: collapse; text-align: center;">  <tr>    <th>f, л/100км</th>    <th>f<sub>i</sub> - f<sub>ср</sub>, л/100км</th>    <th>(f<sub>i</sub> - f<sub>ср</sub>)²</th>  </tr>  <tr>    <td>7.5</td>    <td>-0.975</td>    <td>0.950625</td>  </tr>  <tr>    <td>8</td>    <td>-0.475</td>    <td>0.225625</td>  </tr>  <tr>    <td>8</td>    <td>-0.475</td>    <td>0.225625</td>  </tr>  <tr>    <td>8.2</td>    <td>-0.275</td>    <td>0.075625</td>  </tr>  <tr>    <td>8.5</td>    <td>0.025</td>    <td>0.000625</td>  </tr>  <tr>    <td>8.8</td>    <td>0.325</td>    <td>0.105625</td>  </tr>  <tr>    <td>9</td>    <td>0.525</td>    <td>0.275625</td>  </tr>  <tr>    <td>9.8</td>    <td>1.325</td>    <td>1.755625</td>  </tr></table><p>&nbsp;</p>
+<p><span class="eq"><var>S</var> = &emsp;&thinsp;<span class="o2"><span class="r2"></span><span class="dvc down"><span class="dvc up"><span class="dvr"><small><var>n</var></small><span class="nary">∑</span><small><var>i</var>&hairsp;=&hairsp;1</small></span><var><span class="vec">⃗</span>квадратОтклонения</var><sub><var>i</var></sub><span class="dvl"></span><var>n</var> − 1</span></span></span> = &ensp;&ensp;<span class="o1"><span class="r1"></span><span class="dvc">3,615<span class="dvl"></span>8 − 1</span></span> = 0,7186296</span></p>
 <p>&nbsp;</p>
-<p><span class="eq"><var>максимальноеОтклонение</var> = <b>max</b> ( <b class="b0">|</b>&hairsp;<var><span class="vec">⃗</span>отклонение</var>&hairsp;<b class="b0">|</b> )  = 0,5</span></p>
-<p><span class="eq"><var>β</var><sub>изм</sub> = <span class="dvc"><var>максимальноеОтклонение</var><span class="dvl"></span><var>S</var></span> = <span class="dvc">0,5<span class="dvl"></span>0,2374103</span> = 2,106059</span></p>
-<p><span class="eq"><var>q</var> = 1 − <var>p</var> = 1 − 0,95 = 5 <i>%</i></span></p>
+<p><span class="eq"><var>максимальноеОтклонение</var> = <b>max</b> ( <b class="b0">|</b>&hairsp;<var><span class="vec">⃗</span>отклонение</var>&hairsp;<b class="b0">|</b> )  = 1,325</span></p>
+<p><span class="eq"><var>β</var><sub>изм</sub> = <span class="dvc"><var>максимальноеОтклонение</var><span class="dvl"></span><var>S</var></span> = <span class="dvc">1,325<span class="dvl"></span>0,7186296</span> = 1,843787</span></p>
+<p><span class="eq"><var>q</var> = 1 − <var>p</var> = 1 − 0,9 = 10 <i>%</i></span></p>
 <p>&nbsp;</p>
-<p>Для <span class="eq"><var>q</var> = 5 <i>%</i></span> и <span class="eq"><var>n</var> = 12</span> согласно таблице "Значения допускаемых нормированных отклонений" будет  <span class="eq"><var>β</var> = 2,519</span></p>
+<p>Для <span class="eq"><var>q</var> = 10 <i>%</i></span> и <span class="eq"><var>n</var> = 8</span> согласно таблице "Значения допускаемых нормированных отклонений" будет  <span class="eq"><var>β</var> = 2,172</span></p>
 <p>&nbsp;</p>
-<p>Т.к. <span class="eq"><var>β</var><sub>изм</sub> &lt; <var>β</var> = 2,106059 &lt; 2,519 = 1</span> => измерения успешные </p>
+<p>Т.к. <span class="eq"><var>β</var><sub>изм</sub> = 1,843787</span> < <span class="eq"><var>β</var> = 2,172</span> => измерения без грубых погрешностей </p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <h3> Расчёт погрешности </h3>
 <p>&nbsp;</p>
-<p><span class="eq"><var>S</var><sub>ср</sub> = <span class="dvc"><var>S</var><span class="dvl"></span>&ensp;&hairsp;&hairsp;<span class="o0"><span class="r">√</span><var>n</var></span></span> = <span class="dvc">0,2374103<span class="dvl"></span>&ensp;&hairsp;&hairsp;<span class="o0"><span class="r">√</span>12</span></span> = 0,06853444</span></p>
+<p><span class="eq"><var>S</var><sub>ср</sub> = <span class="dvc"><var>S</var><span class="dvl"></span>&ensp;&hairsp;&hairsp;<span class="o0"><span class="r">√</span><var>n</var></span></span> = <span class="dvc">0,7186296<span class="dvl"></span>&ensp;&hairsp;&hairsp;<span class="o0"><span class="r">√</span>8</span></span> = 0,2540739</span></p>
 <p>&nbsp;</p>
-<p>Для <span class="eq"><var>p</var> = 0,95</span> и <span class="eq"><var>n</var> = 12</span> по таблице Стьюдента <span class="eq"><var>t</var> = 2,201</span></p>
+<p>Для <span class="eq"><var>p</var> = 0,9</span> и <span class="eq"><var>n</var> = 8</span> по таблице Стьюдента <span class="eq"><var>t</var> = 1,895</span></p>
 <p>&nbsp;</p>
-<p><span class="eq"><var>Δf</var> = <var>t</var> · <var>S</var><sub>ср</sub> = 2,201 · 0,06853444 = 0,1508443</span></p>
+<p><span class="eq"><var>Δf</var> = <var>t</var> · <var>S</var><sub>ср</sub> = 1,895 · 0,2540739 = 0,4814701</span> л/100км </p>
 <p>&nbsp;</p>
-<p>Ранее получено <span class="eq"><var>f</var><sub>ср</sub> = 430</span></p>
+<p>Ранее получено <span class="eq"><var>f</var><sub>ср</sub> = 8,475</span></p>
 <p>&nbsp;</p>
-<p>Ответ: f = (430 ± 0.15) кГц, <span class="eq"><var>p</var> = 0,95</span></p>
+<p>Ответ: расход (8.5 ± 0.5) л/100км, <span class="eq"><var>p</var> = 0,9</span></p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
