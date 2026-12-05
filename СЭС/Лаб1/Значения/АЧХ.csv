@@ -1,4 +1,4 @@
-#, Frequency (Hz), Amplitude (Vpp), Gain (dB), Phase (°)
+number, Frequency (Hz), Amplitude (Vpp), Gain (dB), Phase
 1,20.0,2.0000,-17.94,-92.48
 2,25.1,2.0000,-15.95,-93.04
 3,31.6,2.0000,-13.97,-93.84
