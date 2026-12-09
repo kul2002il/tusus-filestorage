@@ -22,12 +22,14 @@
 #let elemR1 = 3.2
 #let elemR2 = 10
 #let elemR3 = 10
+#let f01 = 3 // МГц
 
 Значения элементов схемы:
 #template.mark $C = elemC "мкФ"$;
 #template.mark $R_1 = elemR1 "кОм"$;
 #template.mark $R_2 = elemR2 "кОм"$;
 #template.mark $R_3 = elemR3 "кОм"$;
+#template.mark $f_01 = f01 "МГц"$ (взято из даташита TL084);
 #template.mark $E_"ип" = ±10 "В"$.
 
 = РЕЗУЛЬТАТЫ РАБОТЫ И ИХ АНАЛИЗ
@@ -46,7 +48,6 @@ $ f_"н_теор" = 1 / (2 pi R_1 C ) = 1/(2 dot 3.14 dot elemR1 dot 10^(3) dot 
 
 Верхняя граничная частота:
 
-#let f01 = 3 // МГц
 #let terFHight = calc.round(f01 / terKu * 1000)
 $ f_"в_теор" = f_01 / K_"u_теор" = (f01 "МГц") / terKu = terFHight "кГц" $
 
@@ -76,13 +77,13 @@ $ f_"в_теор" = f_01 / K_"u_теор" = (f01 "МГц") / terKu = terFHight "
 #let dev(theoretical, measured) = calc.abs(calc.round((measured - theoretical) / measured * 100, digits: 2))
 
 #let dFrecKu = dev(terKu, frecKu)
-$ delta K_u = abs(K_"u_теор" - K_"u_АЧХ") / K_"u_теор" = abs(terKu - frecKu) / terKu = dFrecKu% $
+$ delta K_u = abs(K_"u_теор" - K_"u_АЧХ") / K_"u_теор" = abs(terKu - frecKu) / terKu = dFrecKu%; $
 
 #let dFrecFLow = dev(terFLow, frecFLow)
-$ delta f_н = abs(f_"н_теор" - f_"н_АЧХ") / f_"н_теор" = abs(terFLow - frecFLow) / terFLow = dFrecFLow% $
+$ delta f_н = abs(f_"н_теор" - f_"н_АЧХ") / f_"н_теор" = abs(terFLow - frecFLow) / terFLow = dFrecFLow%; $
 
 #let dFrecFHight = dev(terFHight, frecFHight)
-$ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terFHight - frecFHight) / terFHight = dFrecFHight% $
+$ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terFHight - frecFHight) / terFHight = dFrecFHight%. $
 
 
 
@@ -106,7 +107,7 @@ $ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terF
 Нижняя граничная частота составляет:
 
 #let ozcFLow = calc.round(calc.ln(UHight/Ulow) / (2 * 3.14 * Ti / 1000000))
-$ f_н = ln(U_m/U_l) / (2 pi t_и) = ln(UHight/Ulow) / (2 dot 3.14 dot Ti dot 10^(-6)) = ozcFLow "Гц" $
+$ f_н = ln(U_m/U_l) / (2 pi t_и) = ln(UHight/Ulow) / (2 dot 3.14 dot Ti dot 10^(-6)) = ozcFLow "Гц". $
 
 Осциллограмма фронта выходного сигнала усилителя представлены на рисунке@осциллограмма_фронта.
 
@@ -121,7 +122,7 @@ $ f_н = ln(U_m/U_l) / (2 pi t_и) = ln(UHight/Ulow) / (2 dot 3.14 dot Ti dot 10
 Верхняя граничная частота:
 
 #let ozcFHight = calc.round(0.35 / (tF / 1000000))
-$ f_в = 0.35 / t_ф = 0.35 / (tF dot 10^(-9)) = ozcFHight "кГц" $
+$ f_в = 0.35 / t_ф = 0.35 / (tF dot 10^(-9)) = ozcFHight "кГц". $
 
 Отклонение от теоретических составляют:
 
@@ -131,10 +132,10 @@ $ f_в = 0.35 / t_ф = 0.35 / (tF dot 10^(-9)) = ozcFHight "кГц" $
 // $ delta K_u = abs(K_"u_теор" - K_"u_осц") / K_"u_теор" = abs(terKu - ozcKu) / terKu = dOzcKu% $
 
 #let dOzcFLow = dev(terFLow, ozcFLow)
-$ delta f_н = abs(f_"н_теор" - f_"н_осц") / f_"н_теор" = abs(terFLow - ozcFLow) / terFLow = dOzcFLow% $
+$ delta f_н = abs(f_"н_теор" - f_"н_осц") / f_"н_теор" = abs(terFLow - ozcFLow) / terFLow = dOzcFLow%; $
 
-#let dFrecFHight = dev(terFHight, ozcFHight)
-$ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terFHight - frecFHight) / terFHight = dFrecFHight% $
+#let dOzcFHight = dev(terFHight, ozcFHight)
+$ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terFHight - ozcFHight) / terFHight = dOzcFHight%. $
 
 
 
@@ -147,15 +148,12 @@ $ delta f_в = abs(f_"в_теор" - f_"в_АЧХ") / f_"в_теор" = abs(terF
 
 Были получены следующие значения:
 
-#let devOzcFLow = dev(terFLow, ozcFLow)
-#let devFHight = dev(ozcFHight, frecFHight)
-
 #figure(
   table(
     columns: 4,
-    [Параметр], [Теоретическое], [По АЧХ], [По осциллограмме],
+    [Параметр], [Теоретическое], [По АЧХ], [По импульсу],
     [$K_u$     ], [#terKu    ], [#frecKu     , #dFrecKu %     ], [—         , —             ],
-    [$f_н$,  Гц], [#terFLow  ], [#frecFLow   , #dFrecFLow %   ], [#ozcFLow  , #devOzcFLow % ],
-    [$f_в$, кГц], [#terFHight], [#frecFHight , #dFrecFHight  %], [#ozcFHight, #devFHight %  ],
+    [$f_н$,  Гц], [#terFLow  ], [#frecFLow   , #dFrecFLow %   ], [#ozcFLow  , #dOzcFLow % ],
+    [$f_в$, кГц], [#terFHight], [#frecFHight , #dFrecFHight  %], [#ozcFHight, #dOzcFHight %  ],
   ),
 ) <сводная_таблица>
