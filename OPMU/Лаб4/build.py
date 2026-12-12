@@ -47,8 +47,10 @@ def build_S_graph(
 
     # Анализ
 
-    fronts, _ = find_peaks(-s31, prominence=5)
-    fronts = frequency[fronts]
+    max31, _ = find_peaks(s31, prominence=2)
+    max31 = frequency[max31]
+    min21, _ = find_peaks(-s21, prominence=2)
+    min21 = frequency[min21]
 
     # Отрисовка
 
@@ -66,7 +68,7 @@ def build_S_graph(
     graph.configure_axis(axes[2], "S_31, дБ")
     graph.configure_axis(axes[3], "S_41, дБ")
 
-    for switch_frequency in fronts:
+    for switch_frequency in chain(max31): # min21
         graph.add_vertical_line(axes, switch_frequency, f"{round(switch_frequency / 1e9, 2)}")
 
     # Сохранение
