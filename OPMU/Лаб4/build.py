@@ -10,8 +10,6 @@ def build_S_graph(
     output_name: str,
 ) -> None:
     # Ввод
-    out_filename = f"пояснительная записка/images/built/{output_name}.svg"
-
     signals2 = graph.load_time_and_signals_from_csv(
         f"Значения/s12_NO_{input_suffix}.csv",
         {
@@ -47,10 +45,18 @@ def build_S_graph(
 
     # Анализ
 
-    max31, _ = find_peaks(s31, prominence=2)
-    max31 = frequency[max31]
+    max31_peaks, _ = find_peaks(s31, prominence=2)
+    max31 = frequency[max31_peaks]
     min21, _ = find_peaks(-s21, prominence=2)
     min21 = frequency[min21]
+
+    graph.save_json(f"Значения/built/{output_name}.json", {
+        "f0": round(max31[0]/1e9, 3),
+        "s11(f0)": round(s11[max31_peaks[0]], 3),
+        "s21(f0)": round(s21[max31_peaks[0]], 3),
+        "s31(f0)": round(s31[max31_peaks[0]], 3),
+        "s41(f0)": round(s41[max31_peaks[0]], 3),
+    })
 
     # Отрисовка
 
@@ -72,6 +78,7 @@ def build_S_graph(
         graph.add_vertical_line(axes, switch_frequency, f"{round(switch_frequency / 1e9, 2)}")
 
     # Сохранение
+    out_filename = f"пояснительная записка/images/built/{output_name}.svg"
     graph.adjust_figure_padding(figure)
     figure.savefig(out_filename)
     # graph.plt.show()

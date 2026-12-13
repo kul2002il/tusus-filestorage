@@ -2,13 +2,14 @@
 from collections.abc import Callable
 from pathlib import Path
 from typing import Literal, TypeAlias
-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.axes import Axes
 from matplotlib.figure import Figure
 from matplotlib.ticker import MaxNLocator, LogLocator
+import json
+from typing import Any
 
 # Удобные псевдонимы — читаемость сигнатур
 Signals: TypeAlias = dict[str, np.ndarray]
@@ -43,6 +44,11 @@ def load_time_and_signals_from_csv(
         raise ValueError(message)
 
     return signals
+
+def save_json(filename: str | Path, data: Any) -> None:
+    with open(filename, "w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, indent=2)
+    print(f"Сохранено: {filename}")
 
 EdgeType = Literal['any', 'rising', 'falling']
 def get_xs_from_y_by_trigger(
