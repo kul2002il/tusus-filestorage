@@ -23,10 +23,11 @@
   let expression = scope
     .at(key, default: (:))
     .at("expression", default: "")
+    .replace("calc.asin", "arcsin")
+    .replace("calc.acos", "arccos")
+    .replace("calc.atan", "arctan")
+    .replace("calc.pow", "")
     .replace("calc.", "")
-    .replace("asin", "arcsin")
-    .replace("acos", "arccos")
-    .replace("atan", "arctan")
     .replace("*", " dot ")
 
   let out = ()
@@ -70,6 +71,15 @@
 #let setVar(key, name, value, print: true) = {
   name = name.replace("'", "\"")
 
+  if (type(value) == angle) {
+    value = value.rad()
+  }
+
+  value = calc.round(
+    value,
+    digits: calc.max(int(-calc.log(calc.abs(value))+4), 0)
+  )
+
   variableStorage.update(old => {
     old.insert(key, (
       name: name,
@@ -90,7 +100,9 @@
   variableStorage.update(old => {
 
     let value = eval(
-      expression.replace("Var", ".value"),
+      expression
+        .replace("Var", ".value")
+        .replace("^", ","),
       mode: "code",
       scope: old
     )
