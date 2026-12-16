@@ -12,6 +12,8 @@
 
 #let variableStorage = state("variableStorage", (:))
 
+#let getVar(key) = variableStorage.get().at(key).value
+
 #let printVar(
   key,
   print-name: true,
@@ -20,6 +22,11 @@
   print-value: true,
 ) = context {
   let scope = variableStorage.get()
+
+  for (key, var) in scope {
+    scope.at(key).value = str(var.value).replace(".", ",")
+  }
+
   let expression = scope
     .at(key, default: (:))
     .at("expression", default: "")
@@ -58,11 +65,13 @@
   }
 
   if print-value {
-    out.push(str(scope.at(key).value))
+    out.push(scope.at(key).value)
   }
 
+  let formula = out.join(" = ")
+
   eval(
-    out.join(" = "),
+    formula,
     mode: "math",
     scope: scope
   )

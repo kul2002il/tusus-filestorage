@@ -6,12 +6,9 @@
 
 #show figure.where(kind: table): it => {
   set align(left)
-  // Оборачиваем в неразрывный блок и заголовок, и саму таблицу,
-  // чтобы они всегда переносились на новую страницу вместе
   block(breakable: false, width: 100%)[
     #set par(first-line-indent: 0pt, justify: false)
     #set text(size: 14pt)
-    // В ОС ТУСУР 01-2021 заголовок пишется без отступа снизу вплотную к таблице
     #block(below: 0.4em)[
       Таблица #context it.counter.display(it.numbering) — #it.caption.body
     ]
@@ -21,6 +18,15 @@
 
 #show table.cell: set text(size: 10pt)
 #show table.cell: set par(justify: false)
+
+
+#let roundx(x, dx) = {
+  let e = calc.floor(calc.log(dx, base: 10) - calc.log(4, base: 10))
+  let s = calc.pow(10, e)
+  (calc.round(x, digits: -e), calc.round(dx, digits: -e))
+}
+
+
 
 
 
@@ -51,7 +57,7 @@
 
 Преподавателем был выбран вариант, которому соответствует значения элементов #template.setVar("Res", "R'[кОм]'", 11.4) кОм и #template.setVar("Cap", "C'[нФ]'", 3.29) нФ. Измерения происходят при частоте генератора #template.setVar("frec", "f['кГц']", 4) кГц.
 
-#template.setVar("pii", "pi", 3.141, print: false)
+#template.setVar("pii", "pi", 3.1416, print: false)
 
 
 = ХОД ВЫПОЛНЕНИЯ РАБОТЫ
@@ -78,9 +84,10 @@
 
 #template.calcVar(
   "суммаТеор",
-  "2 sum phi",
-  "2*(фнчТеорVar - фвчТеорVar)"
-) = $pi$
+  "sum abs(phi_i)",
+  "calc.abs(фнчТеорVar) + calc.abs(фвчТеорVar)",
+) = $pi / 2$
+
 
 == Измерение при помощи изображения полного периода сигналов
 
@@ -107,14 +114,14 @@
 Методическая погрешность измерения заключается во внесении паразитных параметров средств измерения:
 #template.mark входное сопротивление осциллографа: #template.setVar("RОсциллографа", "R_'осц' ['МОм']", 1)~МОм;
 #template.mark входная ёмкость осциллографа: #template.setVar("CОсциллографа", "C_'осц' ['пФ']", 25)~пФ;
-#template.mark ёмкость соединительного кабеля: #template.setVar("CКабеля", "C_'каб' ['пФ']", 20)~пФ.
+#template.mark ёмкость соединительного кабеля: #template.setVar("CКабеля", "C_'каб' ['пФ']", 50)~пФ.
 
 Методическая погрешность составляет:
 
 #template.calcVar(
   "фнчПериодМет",
   "Delta phi_'ФНЧ, период, мет' ['рад']",
-  "-calc.atan(calc.tan(фнчПериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчПериодСМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фнчПериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчПериодСМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад;
 
 Фазовый сдвиг с учётом методической погрешности составляет:
@@ -122,7 +129,7 @@
 #template.calcVar(
   "фнчПериод",
   "phi_'ФНЧ, период, 0' ['рад']",
-  "фнчПериодСМVar - фнчПериодМетVar"
+  "фнчПериодСМVar + фнчПериодМетVar"
 ) рад;
 
 
@@ -134,7 +141,7 @@
 #template.calcVar(
   "фнчПериодСлуч",
   "Delta phi_'ФНЧ, период, случ' ['рад']",
-  "calc.abs(фнчПериодVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(TфнчVar^2) + 1 / calc.pow(DTфнчVar^2) ))"
+  "calc.abs(фнчПериодСМVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(TфнчVar^2) + 1 / calc.pow(DTфнчVar^2) ))"
 )
 
 
@@ -158,7 +165,7 @@
 #template.calcVar(
   "фвчПериодМет",
   "Delta phi_'ФВЧ, период' ['рад']",
-  "-calc.atan(calc.tan(фвчПериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчПериодСМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фвчПериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчПериодСМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад.
 
 Фазовый сдвиг с учётом методической погрешности составляет:
@@ -166,15 +173,15 @@
 #template.calcVar(
   "фвчПериод",
   "phi_'ФВЧ, период, 0' ['рад']",
-  "фвчПериодСМVar - фвчПериодМетVar"
+  "фвчПериодСМVar + фвчПериодМетVar"
 ) рад.
 
 Случайная погрешность вызвана считыванием значений с экрана ЭЛТ осциллографа и составляет:
 
 #template.calcVar(
   "фвчПериодСлуч",
-  "Delta phi_'ФНЧ, период, случ' ['рад']",
-  "calc.abs(фвчПериодVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(TфнчVar^2) + 1 / calc.pow(DTфвчVar^2) ))"
+  "Delta phi_'ФВЧ, период, случ' ['рад']",
+  "calc.abs(фвчПериодСМVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(TфнчVar^2) + 1 / calc.pow(DTфвчVar^2) ))"
 )
 
 
@@ -213,7 +220,7 @@
 #template.calcVar(
   "фнчПолупериодМет",
   "Delta phi_'ФНЧ, полупериод, мет' ['рад']",
-  "-calc.atan(calc.tan(фнчПолупериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчПолупериодСМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фнчПолупериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчПолупериодСМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад.
 
 Фазовый сдвиг с учётом методической погрешности составляет:
@@ -221,7 +228,7 @@
 #template.calcVar(
   "фнчПолупериод",
   "phi_'ФНЧ, полупериод, 0' ['рад']",
-  "фнчПолупериодСМVar - фнчПолупериодМетVar"
+  "фнчПолупериодСМVar + фнчПолупериодМетVar"
 ) рад.
 
 Случайная погрешность вызвана считыванием значений с экрана ЭЛТ осциллографа и составляет:
@@ -229,7 +236,7 @@
 #template.calcVar(
   "фнчПолупериодСлуч",
   "Delta phi_'ФНЧ, полупериод, случ' ['рад']",
-  "calc.abs(фнчПолупериодVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AфнчVar^2) + 1 / calc.pow(BфнчVar^2) ))"
+  "calc.abs(фнчПолупериодСМVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AфнчVar^2) + 1 / calc.pow(BфнчVar^2) ))"
 ) рад.
 
 
@@ -259,7 +266,7 @@
 #template.calcVar(
   "фвчПолупериодМет",
   "Delta phi_'ФВЧ, полупериод, мет' ['рад']",
-  "-calc.atan(calc.tan(фвчПолупериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчПолупериодСМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фвчПолупериодСМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчПолупериодСМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад.
 
 Фазовый сдвиг с учётом методической погрешности составляет:
@@ -267,7 +274,7 @@
 #template.calcVar(
   "фвчПолупериод",
   "phi_'ФВЧ, полупериод, 0' ['рад']",
-  "фвчПолупериодСМVar - фвчПолупериодМетVar"
+  "фвчПолупериодСМVar + фвчПолупериодМетVar"
 ) рад.
 
 Случайная погрешность вызвана считыванием значений с экрана ЭЛТ осциллографа и составляет:
@@ -275,7 +282,7 @@
 #template.calcVar(
   "фвчПолупериодСлуч",
   "Delta phi_'ФВЧ, полупериод, случ' ['рад']",
-  "calc.abs(фвчПолупериодVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AфвчVar^2) + 1 / calc.pow(BфнчVar^2) ))"
+  "calc.abs(фвчПолупериодСМVar * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AфвчVar^2) + 1 / calc.pow(BфнчVar^2) ))"
 ) рад.
 
 
@@ -293,20 +300,20 @@
 
 #figure(
   image("images/эллипс.png", width: 70%),
-  caption: [Половина периода сигнала],
+  caption: [Независимые сигналы на входе и выходе ФНЧ],
 ) <эллипс>
 
 Были определены геометрические характеристики изображения для ФНЧ:
-#template.mark длинна вписанной вертикальной оси #template.setVar("Aell", "A_'эллипс, ФНЧ'", 5.4);
-#template.mark вертикальный размер изображения #template.setVar("Bell", "B_'эллипс, ФНЧ'", 8);
-#template.mark длинна вписанной горизонтальной оси #template.setVar("Cell", "C_'эллипс, ФНЧ'", 6.8);
-#template.mark горизонтальный размер изображения #template.setVar("Dell", "D_'эллипс, ФНЧ'", 10).
+#template.mark длинна вписанной вертикальной оси #template.setVar("Aell", "A_'эллипс, ФНЧ' ['мм']", 54) мм;
+#template.mark вертикальный размер изображения #template.setVar("Bell", "B_'эллипс, ФНЧ' ['мм']", 80) мм;
+#template.mark длинна вписанной горизонтальной оси #template.setVar("Cell", "C_'эллипс, ФНЧ' ['мм']", 68) мм;
+#template.mark горизонтальный размер изображения #template.setVar("Dell", "D_'эллипс, ФНЧ' ['мм']", 100) мм.
 
 С учётом знаков, полученными при предыдущих измерениях, фазовый сдвиг составляет:
 
-#template.calcVar("фнчЭллипсABсМ", "phi_'ФНЧ, эллипс, AB'", "-calc.asin(AellVar/BellVar)");
+#template.calcVar("фнчЭллипсABсМ", "phi_'ФНЧ, эллипс, AB'", "-calc.asin((AellVar)/(BellVar))");
 
-#template.calcVar("фнчЭллипсCDсМ", "phi_'ФНЧ, эллипс, CD'", "-calc.asin(CellVar/DellVar)").
+#template.calcVar("фнчЭллипсCDсМ", "phi_'ФНЧ, эллипс, CD'", "-calc.asin((CellVar)/(DellVar))").
 
 Методическая погрешность измерения заключается во внесении тех же паразитных параметров осциллографа и кабеля.
 Методическая погрешность составляет:
@@ -314,7 +321,7 @@
 #template.calcVar(
   "фнчЭллипсABМет",
   "Delta phi_'ФНЧ, эллипс AB, мет' ['рад']",
-  "-calc.atan(calc.tan(фнчЭллипсABсМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчЭллипсABсМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фнчЭллипсABсМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчЭллипсABсМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад.
 
 
@@ -322,16 +329,16 @@
 
 #template.calcVar(
   "фнчЭллипсAB",
-  "phi_'ФНЧ, полупериод, 0' ['рад']",
-  "фнчЭллипсABсМVar - фнчЭллипсABМетVar"
+  "phi_'ФНЧ, эллипс, 0' ['рад']",
+  "фнчЭллипсABсМVar + фнчЭллипсABМетVar"
 ) рад.
 
 Случайная погрешность вызвана считыванием значений с экрана ЭЛТ осциллографа и составляет:
 
 #template.calcVar(
   "фнчЭллипсABСлуч",
-  "Delta phi_'ФНЧ, полупериод, случ' ['рад']",
-  "calc.abs( calc.tan(фнчЭллипсABVar) * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AellVar^2) + 1 / calc.pow(BellVar^2) ))"
+  "Delta phi_'ФНЧ, эллипс, случ' ['рад']",
+  "calc.abs( фнчЭллипсABсМVar *  calc.tan(фнчЭллипсABсМVar) * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AellVar^2) + 1 / calc.pow(BellVar^2) ))"
 ) рад.
 
 
@@ -344,16 +351,16 @@
 
 
 Аналогично были определены геометрические характеристики изображения для ФВЧ:
-#template.mark длинна вписанной вертикальной оси #template.setVar("Aell", "A_'эллипс, ФВЧ'", 5.8);
-#template.mark вертикальный размер изображения #template.setVar("Bell", "B_'эллипс, ФВЧ'", 8);
-#template.mark длинна вписанной горизонтальной оси #template.setVar("Cell", "C_'эллипс, ФВЧ'", 7.2);
-#template.mark горизонтальный размер изображения #template.setVar("Dell", "D_'эллипс, ФВЧ'", 10).
+#template.mark длинна вписанной вертикальной оси #template.setVar("Aell", "A_'эллипс, ФВЧ' ['мм']", 58) мм;
+#template.mark вертикальный размер изображения #template.setVar("Bell", "B_'эллипс, ФВЧ' ['мм']", 80) мм;
+#template.mark длинна вписанной горизонтальной оси #template.setVar("Cell", "C_'эллипс, ФВЧ' ['мм']", 72) мм;
+#template.mark горизонтальный размер изображения #template.setVar("Dell", "D_'эллипс, ФВЧ' ['мм']", 100) мм.
 
 С учётом знаков, полученными при предыдущих измерениях, фазовый сдвиг составляет:
 
-#template.calcVar("фвчЭллипсABсМ", "phi_'ФВЧ, эллипс, AB'", "calc.asin(AellVar/BellVar)");
+#template.calcVar("фвчЭллипсABсМ", "phi_'ФВЧ, эллипс, AB'", "calc.asin((AellVar)/(BellVar))");
 
-#template.calcVar("фвчЭллипсCDсМ", "phi_'ФВЧ, эллипс, CD'", "calc.asin(CellVar/DellVar)").
+#template.calcVar("фвчЭллипсCDсМ", "phi_'ФВЧ, эллипс, CD'", "calc.asin((CellVar)/(DellVar))").
 
 Методическая погрешность измерения заключается во внесении тех же паразитных параметров осциллографа и кабеля.
 Методическая погрешность составляет:
@@ -361,7 +368,7 @@
 #template.calcVar(
   "фвчЭллипсABМет",
   "Delta phi_'ФВЧ, эллипс AB, мет' ['рад']",
-  "-calc.atan(calc.tan(фвчЭллипсABсМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчЭллипсABсМVar) * (RОсциллографаVar) / (ResVar * 1000))"
+  "-calc.atan(calc.tan(фвчЭллипсABсМVar) * (CОсциллографаVar + CКабеляVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчЭллипсABсМVar) * (ResVar) / (RОсциллографаVar * 1000))"
 ) рад.
 
 
@@ -369,16 +376,16 @@
 
 #template.calcVar(
   "фвчЭллипсAB",
-  "phi_'ФВЧ, полупериод, 0' ['рад']",
-  "фвчЭллипсABсМVar - фвчЭллипсABМетVar"
+  "phi_'ФВЧ, эллипс, 0' ['рад']",
+  "фвчЭллипсABсМVar + фвчЭллипсABМетVar"
 ) рад.
 
 Случайная погрешность вызвана считыванием значений с экрана ЭЛТ осциллографа и составляет:
 
 #template.calcVar(
   "фвчЭллипсABСлуч",
-  "Delta phi_'ФВЧ, полупериод, случ' ['рад']",
-  "calc.abs( calc.tan(фвчЭллипсABVar) * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AellVar^2) + 1 / calc.pow(BellVar^2) ))"
+  "Delta phi_'ФВЧ, эллипс, случ' ['рад']",
+  "calc.abs( фвчЭллипсABсМVar * calc.tan(фвчЭллипсABсМVar) * 0.4 * толщVar * calc.sqrt( 1 / calc.pow(AellVar^2) + 1 / calc.pow(BellVar^2) ))"
 ) рад.
 
 
@@ -388,31 +395,75 @@
 
 
 
-== Измерение на фазометре Ф2-16
+== Измерение на фазометре Ф2-1
 
-Измерения на фазометре Ф2-16, согласно документации, с учётом знаков, полученных в измерениях выше, составляют:
-#template.mark #template.setVar("фнчФ2", "phi_'Ф2-16, ФНЧ'", -43deg)
-#template.mark #template.setVar("фнчФ2Д", "delta phi_'Ф2-16, ФНЧ'", 1.5deg)
-#template.mark #template.setVar("фвчФ2", "phi_'Ф2-16, ФВЧ'", 45deg)
-#template.mark #template.setVar("фвчФ2Д", "delta phi_'Ф2-16, ФВЧ'", 1.5deg)
+Измерения на фазометре Ф2-1, согласно документации, с учётом знаков, полученных в измерениях выше, составляют:
+
+#template.mark #template.setVar("фнчФ2СМ", "phi_'Ф2-1, ФНЧ'", -43deg) ;
+#template.mark #template.setVar("фнчФ2д", "delta phi_'Ф2-1, ФНЧ'", 1.5deg) ;
+#template.mark #template.setVar("фвчФ2СМ", "phi_'Ф2-1, ФВЧ'", 45deg) ;
+#template.mark #template.setVar("фвчФ2д", "delta phi_'Ф2-1, ФВЧ'", 1.5deg) .
+
+Пересчитывая в абсолютную погрешность:
+#template.mark #template.calcVar("фнчФ2Случ", "Delta phi_'Ф2-1, ФНЧ'", "calc.abs(фнчФ2СМVar * фнчФ2дVar)") ;
+#template.mark #template.calcVar("фвчФ2Случ", "Delta phi_'Ф2-1, ФВЧ'", "calc.abs(фвчФ2СМVar * фвчФ2дVar)") .
+
+
+Методическая погрешность измерения заключается во внесении паразитных параметров средств измерения:
+#template.mark входное сопротивление фазометра: #template.setVar("RФазометра", "R_'фаз' ['МОм']", 2)~МОм;
+#template.mark входная ёмкость фазометра: #template.setVar("Cфазометра", "C_'фаз' ['пФ']", 25)~пФ;
+#template.mark ёмкость соединительного кабеля фазометра: #template.setVar("CКабеляФазометра", "C_'каб,фаз' ['пФ']", 50)~пФ.
+
+Методическая погрешность составляет:
+
+#template.calcVar(
+  "фнчФ2Мет",
+  "Delta phi_'ФНЧ, Ф2-1, мет' ['рад']",
+  "-calc.atan(calc.tan(фнчФ2СМVar) * (CфазометраVar + CКабеляФазометраVar) / (CapVar * 1000)) + calc.atan(calc.tan(фнчФ2СМVar) * (ResVar) / (RФазометраVar * 1000))"
+) рад;
+
+#template.calcVar(
+  "фвчФ2Мет",
+  "Delta phi_'ФВЧ, Ф2-1, мет' ['рад']",
+  "-calc.atan(calc.tan(фвчФ2СМVar) * (CфазометраVar + CКабеляФазометраVar) / (CapVar * 1000)) + calc.atan(calc.tan(фвчФ2СМVar) * (ResVar) / (RФазометраVar * 1000))"
+) рад;
+
+Фазовый сдвиг с учётом методической погрешности составляет:
+
+#template.calcVar(
+  "фнчФ2",
+  "phi_'ФНЧ, Ф2-1, 0' ['рад']",
+  "фнчФ2СМVar + фнчФ2МетVar"
+) рад;
+
+#template.calcVar(
+  "фвчФ2",
+  "phi_'ФВЧ, Ф2-1, 0' ['рад']",
+  "фвчФ2СМVar + фвчФ2МетVar"
+) рад;
 
 
 
 
 #template.numberlessHeader[Заключение]
 
-В процессе выполнения лабораторной работы было проведено изучение методов измерения фазовых сдвигов электрических сигналов методом периода, полупериода, эллипса и с помощью фазометра Ф2-16, произведён анализ точности измерений, определены систематические и случайные погрешности измерений. Результаты представлены в таблице@результаты_измерений.
+В процессе выполнения лабораторной работы было проведено изучение методов измерения фазовых сдвигов электрических сигналов методом периода, полупериода, эллипса и с помощью фазометра Ф2-1, произведён анализ точности измерений, определены систематические и случайные погрешности измерений. Результаты представлены в таблице@результаты_измерений.
 
-#let printValue(key) = template.printVar(
-  key,
-  print-name: false,
-  print-expression: false,
-  print-calculation: false,
-  print-value: true,
-)
+#let printVarRounded(key) = {
+  let rad = template.getVar(key)
+  let drad = template.getVar(key + "Случ")
+  let deg = rad*180/3.1416
+  let ddeg = drad*180/3.1416
+  (rad, drad) = roundx(rad, drad)
+  (deg, ddeg) = roundx(deg, ddeg)
+  (
+    [#rad (#deg°)],
+    [#drad (#ddeg°)],
+  )
+}
 
 #figure(
-  table(
+  context table(
     columns: (1fr, 2fr, 1fr, 1fr),
     [Объект измерения],
     [Метод измерения],
@@ -421,37 +472,28 @@
 
     table.cell(rowspan: 6)[Интегрирующая цепочка (ФНЧ)],
     [Измерителем разности фаз],
-    printValue("фнчФ2"),
-    printValue("фнчФ2Д"),
+    ..printVarRounded("фнчФ2"),
     table.cell(colspan: 3)[Осциллографом INSTEK GОS-620FG:],
     table.cell(colspan: 3)[1. Метод линейной развертки],
     [а) за полный период],
-    printValue("фнчПериод"),
-    printValue("фнчПериодСлуч"),
+    ..printVarRounded("фнчПериод"),
     [б) за половину периода],
-    printValue("фнчПолупериод"),
-    printValue("фнчПолупериодСлуч"),
+    ..printVarRounded("фнчПолупериод"),
     [2. Метод эллипса],
-    printValue("фнчЭллипсAB"),
-    printValue("фнчЭллипсABСлуч"),
+    ..printVarRounded("фнчЭллипсAB"),
 
     table.cell(rowspan: 6)[Дифференцирующая цепочка (ФВЧ)],
     [Измерителем разности фаз],
-    printValue("фвчФ2"),
-    printValue("фвчФ2Д"),
+    ..printVarRounded("фвчФ2"),
     table.cell(colspan: 3)[Осциллографом INSTEK GОS-620FG:],
     table.cell(colspan: 3)[1. Метод линейной развертки],
     [а) за полный период],
-    printValue("фвчПериод"),
-    printValue("фвчПериодСлуч"),
+    ..printVarRounded("фвчПериод"),
     [б) за половину периода],
-    printValue("фвчПолупериод"),
-    printValue("фвчПолупериодСлуч"),
+    ..printVarRounded("фвчПолупериод"),
     [2. Метод эллипса],
-    printValue("фвчЭллипсAB"),
-    printValue("фвчЭллипсABСлуч"),
+    ..printVarRounded("фвчЭллипсAB"),
   ),
+  kind: table,
   caption: [Результаты измерений]
 ) <результаты_измерений>
-
-
