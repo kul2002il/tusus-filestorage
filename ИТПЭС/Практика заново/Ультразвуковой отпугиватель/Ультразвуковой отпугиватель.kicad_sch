@@ -5,7 +5,8 @@
 	(uuid "95a0d981-d6e9-4011-b7db-acf78333be8f")
 	(paper "A4" portrait)
 	(title_block
-		(comment 2 "И.В. Кулманаков")
+		(title "Схема электрическая\\nпринципиальная")
+		(comment 1 "КУДР.75871.001 Э3")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic_GOST:CONN_2"
@@ -1256,7 +1257,7 @@
 		(uuid "78ad811b-528c-47b1-8caf-2bb76f96cc93")
 	)
 	(junction
-		(at 53.34 163.83)
+		(at 45.72 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f3ed3ec-5b4f-49ba-9a26-4f8a2bfbf043")
@@ -1280,7 +1281,7 @@
 		(uuid "ad5a73b6-8952-4e65-bb8a-3a91daee1f82")
 	)
 	(junction
-		(at 59.69 172.72)
+		(at 52.07 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8ee49e7-da5a-4f8f-b7fd-ef470bc8675b")
@@ -1391,7 +1392,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 73.66) (xy 53.34 73.66)
+			(xy 135.89 73.66) (xy 45.72 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1431,7 +1432,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 163.83) (xy 53.34 172.72)
+			(xy 45.72 163.83) (xy 45.72 172.72)
 		)
 		(stroke
 			(width 0)
@@ -1471,7 +1472,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 73.66) (xy 53.34 163.83)
+			(xy 45.72 73.66) (xy 45.72 163.83)
 		)
 		(stroke
 			(width 0)
@@ -1501,7 +1502,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 137.16) (xy 83.82 137.16)
+			(xy 52.07 137.16) (xy 83.82 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1611,7 +1612,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 172.72) (xy 59.69 172.72)
+			(xy 45.72 172.72) (xy 52.07 172.72)
 		)
 		(stroke
 			(width 0)
@@ -1631,7 +1632,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 172.72) (xy 83.82 172.72)
+			(xy 52.07 172.72) (xy 83.82 172.72)
 		)
 		(stroke
 			(width 0)
@@ -1669,7 +1670,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "55846c92-1825-453a-98c3-2062bac91fb9")
 		(property "Reference" "R6"
 			(at 144.78 116.205 90)
@@ -1677,18 +1677,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 144.78 120.015 90)
+			(at 144.526 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -1700,7 +1704,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1711,7 +1717,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1722,7 +1730,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1733,7 +1743,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1744,7 +1756,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1773,7 +1787,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5b081d5b-a5d0-4ccf-bedb-b7ad50607759")
 		(property "Reference" "R4"
 			(at 106.68 116.205 90)
@@ -1781,18 +1794,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 106.68 120.015 90)
+			(at 106.426 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -1804,7 +1821,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1815,7 +1834,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1826,7 +1847,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1837,7 +1860,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1848,7 +1873,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1869,7 +1896,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 59.69 146.05 90)
+		(at 52.07 146.05 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1877,82 +1904,95 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5f396182-aff0-4681-8c1e-e9190aebe749")
 		(property "Reference" "R1"
-			(at 63.5 144.145 90)
+			(at 55.88 144.145 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 63.5 147.955 90)
+			(at 55.88 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 59.055 148.59 0)
+			(at 51.435 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.135 145.415 0)
+			(at 56.515 145.415 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 59.69 146.05 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Наименование" "МЛТ-0,125-${Value}Ом"
-			(at 59.69 146.05 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Тип" "Резисторы"
-			(at 59.69 146.05 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -1981,7 +2021,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "62f701cd-5de7-453b-90f2-3bfe41b62fd2")
 		(property "Reference" "VD1"
 			(at 127 94.615 90)
@@ -1989,18 +2028,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "КД503А"
-			(at 127 98.425 90)
+			(at 127.254 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -2012,7 +2055,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2023,7 +2068,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2034,7 +2081,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2045,7 +2094,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2056,7 +2107,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2085,7 +2138,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a248e1c1-f8e1-481b-ab35-19884ae469b6")
 		(property "Reference" "ZQ1"
 			(at 162.56 116.205 90)
@@ -2093,18 +2145,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "ЗП-З"
-			(at 162.56 120.015 90)
+			(at 162.306 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -2116,7 +2172,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2127,7 +2185,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2138,7 +2198,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2149,7 +2211,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2160,7 +2224,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2197,7 +2263,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2207,7 +2275,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2218,7 +2288,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2229,7 +2301,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2240,7 +2314,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2251,7 +2327,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2262,7 +2340,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2291,15 +2371,16 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "aa3fda82-801d-4413-89d2-e774a89eb931")
 		(property "Reference" "C1"
-			(at 92.71 134.62 90)
+			(at 92.71 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2309,7 +2390,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2320,7 +2403,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2331,7 +2416,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2342,7 +2429,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2353,7 +2442,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2364,7 +2455,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2385,7 +2478,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R_POT1")
-		(at 59.69 163.83 90)
+		(at 52.07 163.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2393,82 +2486,95 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b00ca0e0-d949-449c-ab05-d15cab231bcf")
 		(property "Reference" "R2"
-			(at 63.5 161.925 90)
+			(at 55.88 161.925 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 63.5 165.735 90)
+			(at 55.88 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical"
-			(at 59.055 166.37 0)
+			(at 51.435 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.135 163.195 0)
+			(at 56.515 163.195 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 59.69 163.83 0)
+			(at 52.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Наименование" "Подстроечный 10 кОм 3296W-1-103LF"
-			(at 59.69 163.83 0)
+			(at 52.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
 		(property "Тип" "Резисторы"
-			(at 59.69 163.83 0)
+			(at 52.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2508,7 +2614,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2519,7 +2627,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2530,7 +2640,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2541,7 +2653,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2552,7 +2666,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2562,7 +2678,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 2 2)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2572,7 +2690,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 2 2)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2583,7 +2703,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2615,23 +2737,27 @@
 		(dnp no)
 		(uuid "be210d6b-dd44-4c21-8853-f33cfd6a1b28")
 		(property "Reference" "VT1"
-			(at 78.74 155.702 0)
+			(at 76.2 155.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "КТ362Б"
-			(at 75.438 160.02 0)
+			(at 73.152 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2642,7 +2768,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2653,7 +2781,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2664,7 +2794,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2675,7 +2807,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2686,7 +2820,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2718,7 +2854,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c867d28a-f9be-4950-9a99-93479ccdd02d")
 		(property "Reference" "R5"
 			(at 127 116.205 90)
@@ -2726,18 +2861,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 127 120.015 90)
+			(at 126.746 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -2749,7 +2888,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2760,7 +2901,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2771,7 +2914,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2782,7 +2927,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2793,7 +2940,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2824,23 +2973,27 @@
 		(dnp no)
 		(uuid "d6b88cbe-0ffb-41c2-8ef0-77b5ac809a44")
 		(property "Reference" "VT2"
-			(at 146.05 155.702 0)
+			(at 150.368 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "КТ362Б"
-			(at 149.352 160.02 0)
+			(at 153.67 160.782 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2851,7 +3004,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2862,7 +3017,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2873,7 +3030,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2884,7 +3043,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2895,7 +3056,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2927,7 +3090,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fa4e1c82-4055-478e-b24f-c5e3310f4851")
 		(property "Reference" "R3"
 			(at 87.63 116.205 90)
@@ -2935,18 +3097,22 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "10кОм"
-			(at 87.63 120.015 90)
+			(at 87.376 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.0066 2.0066)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -2958,7 +3124,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2969,7 +3137,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2980,7 +3150,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -2991,7 +3163,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -3002,7 +3176,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 3.5 3.5)
+					(thickness 0.7)
+					(bold yes)
 				)
 			)
 		)
@@ -3031,31 +3207,32 @@
 		(file
 			(name "gost_portrait.kicad_wks")
 			(type worksheet)
-			(data |KLUv/WBfIJUnAHYrhDFQdTow6/sN5DR/vmVgznO2BusTYfKKtjvhvi10ZG94TYSBbSllkimVFJR/
-				JcJMEVMDfgBnAH0A+7i/V7RtMozaypdq5qcZrpsZRiDAHs4EVZBu6xqySW21zWzTNgydddu8dNNQ
-				ELUVhm6mgQBjdno0GbV0MzePRqnG8NEoVf0DB9uoSm6GcTaNZ4E6zE71Xbnl9oE2YBIzwzpU9Vbv
-				nMBANDQptZ8IOkHULgCN0ESazsLkaD5UNEZm9/79u9xl5HdPynXenmlUy9wzO+R1zh0M8Ch73eUu
-				o3uQv//xilyve4/s3q59/3GHnOtLOoz/0P35ubcvn0eXsP+xu2O37n9dXy3/8boIPwZsKDq/6KL7
-				t6iTabyZhtGPRrd9MrKkXrwFmytItSP6Nhz192Ped4/ckfd6PDpVcHTAOnYqJhQnU3XZaL5KLvGS
-				KrWkVONbcLPZCWk81LKEGt/86uhEqhnu2kk1VNviumVSWaqpkipKxai9TZrNzYocMAqKgLDa9y34
-				vCDtgyDAGGulWpxSakstVdJLAWZpaFKGAJV/5H7s7V6/xR0hX0y3KC9+6+LleB9CN/BYvrjfn9C9
-				8yG6O800B2rlQ8i89z7I8EouyDznCpldaakk1+g0Ilvk4tikkAhRQLr/40Vnj839uEt1TXUtl1r6
-				+HbNUk/qSjW51KU4ndSPfetJvihOoxNLSrU8roFkqDFJqmZEkoKkkGENYZXAGILVnR2SQAyCMBgC
-				QSAJYhQEQgJIDCGEEEIIIoqIkGQ7ILMgQfivlGy7fIIh32xu1rMS7V9tX8Y0hv5JoJu5sh9Rsqj4
-				3CqSm2nBM044xoP3O8ZSZCl52BqX4cYaktE/GwXHYRF0XX9voHp025zZoiugfR7/UYmUiqB0tcdA
-				TA0NKtLQ8MuEI2TuZWb7V6MH4jOx0ynQQ/8rO9actk1QZS0I+VqNtB+NfKgvFrJddPfrkziywAVg
-				xwC/YcmNO3kvC0vnZ0HWThTb8sDAWIaK8X0Pw4R08aCCvJHAkE4H/ySENw3xnt7g9dt82a6Pyc4C
-				jKZsmjfglvNzUOyJifeRJDYjFQZ8mCe1em4fa+zFsQkhyipUrSrcs08t0AZSNw/xlPh0YvRUCrwT
-				kdmvD5JowyinY58R3xbTzNkowzpGcX/aWRsGTe5fWzdnGX3Rm4w583Ys6Iax1FN/FAb/+eT8H6TC
-				FwF+FoXn2+np9IkYesZabREA95xjT3EO07UJKxhQLlKrzsrAOXMFTl5nvEamOdAaF75KTAqHtm0o
-				oKYLKRRfdoQUtGb7OnMEM4SB6Wki1EQJU3T5BA6Pzuc4PkpgANVVlyuXrupaeMnBsJCCUeHwxGGN
-				YH8NTiLJpMb/YNhVrMA3AoB8lP6O7pR5RO4EKXTYPfVaZSWKnZS0oLGbA7Ay5dJtFEdBauH8lrLw
-				ukgYFymibtIQTXfyUm7b+GCJSgiR7GbZ3sf17evGy0Cr+FXkJfXjFbVJkK8EUZ3AqBqyunNIUU5n
-				Xyqj52PkBmIXtBAwgKsYobEsQdT2E1boYbNrtDqf1JjvV1KRI2Hy2eomc9iJN8kOSUwhSCW4RKLh
-				pXUwIy8SyOy8bsX04zpzSl40BQCySEQYjEZffAkXkntIxjy4JG+WGNmypsQli2eza5vRy+j3lVx9
-				5EXrCpRcPhLxp/pCVRqtr8gDNT6kCg==|
+			(data |KLUv/WD/IW0pACZtjjkwb9QBigT2AfpfEvyAT7zAdYcHv6zZQZXJO8ku1NonL0QsQKnjfzIPjudv
+				KWWSKU26l/PEwEE7gyqGAHEAhgAqqehpdroFKriziZmT2KrGili0sCuTwdHVZpUYJbOJzEQEFTzR
+				2KEsmYkYpXNJeWV4LrmxqTCoVrXBqA5GasSuuLS6ITWVg2hVnMpLrfFBlclPlJRIROJhIGO20vIE
+				M6k0EcPxTBS7JIVFK24oEUkFMrP3tlpXlWGxASUiyRY4wGioTLWAEs+aXZ5LBU8kkElhVGKimKIZ
+				SnExUfmJMkO+x7yNJ3f4+LdBqOvt1iUva5/ZHeuur7N484M9ucN/jr+/ceu+P7a4t6Wd+7PbO/07
+				dn9u2/Rh8+fQ9Td2Xw6OdXHcUB61rkp6rv3XbZ4afuP3rRxYxqo83KKpHyEd39sn5ogJMj9Cpkoe
+				I2aHvtQgT5KEEWh0osSUOExQxKzQPCE0N7i2A/V3e/fH/VinxqDRBA1t0eU14SFh9DFDMjRPopA3
+				QRNThGi+l5xakfOhOpQIQ4fhm9sEjULzwk4aJSUv7KlLHvPE/JihSWJamI1FacWMcmhUMmOgQGrX
+				l1ySykKWHO3W190N9msnPbQocCFwkZKjjbWhO+7n1tv8Je7neGpuuu5Ny/q9/dI27d0nvef4cmFh
+				oLHGDdjcKx+RSOvSePr9CS4EYBg4MKC9NytkAAAgBGjrERBYYAjAgBBAQVDMEBNoBIJhf5j4dcjD
+				cyQ6dH9He87+mrsFgWKoQUmnZkakJEmSNgNBFSGKUMfOdKI4JINACIJgEMRhHEYikhEQRBQREmIE
+				hECBkGwdUaw6zDtD4WPrpc3lJR+qdTJM8oOahZhqyUW8em8OdViB1GruF7TnAnGpOxWSQ5WgbbLh
+				rmBQjLipOKAaQ3W5OQVIUfohHM4H2/zcOKNdgRqgunFurtmUaCUbM2V1rXc9TJJW85st+2d9xWMY
+				/aFeRDG7Ggv+09gI0nmqvNnxxMWC79+T//gAL424UqQ3n/3yrklwx8iI9D2XXp9ckZxvBCrCh+i/
+				FjtpY72hYw9EqUikSNuqJhCtuJFTA668pxMRu10OCl2I31z2gyFEA4dBitSjOC0uYgn0Yih/5AYY
+				5gyND7+7D3JMxCDfP0YKyc2ea8xBTc5u68ETO+/jS+bq1Bkt0C/4Pwi9AscIO/fy6N5XgYeWMVV1
+				h/3jEdT7w6eILrMskw4WRRVsIvJJBihrt9K/4DFKNAysUphxRMpiJzuYhnTR5QXzP11xiahgwPth
+				F/nl/oKq5FRxRRHawpzaHUohvLR+HLHFEDqqAhBhMay2gBsoOKuyPrzjjod/KWac6LNLX6MFscXJ
+				QB/tLnalJmHzL1vV0zC7bLLMvbIGGClS1Y3RdoO4iB4eWh5Z4O4PnhJBo2E1Fe6ffx9qW7e6nOdX
+				bo5HRgxEGNmXTD0AoWQJWChViy/VVAul1l8qB0zfObEph4YkEYcOiFlH5RbcbST+8Lw2m94HdKfa
+				haOCpKZjC6Y0gLheDABrS91+CIOFt9QDrZQpih/BUniGGL4pzqXHGuE4A4II7G0KjRk/Cukgz8LV
+				lx0fLDph/AzknvKVoeXwM1CpUmKwB5IP/soksWF3AtpnwPMskzOvDU5fqQPGAt4oCBDCYusacqcD
+				vzbYwqlYuvF3byb+1QECg16R+lwHnz0DkEP6FyzqOSQYnAPXtl8vqfvJwyMmfLENGmdBnjd6JDCv
+				JLqxX9IDM/U0eq6897/XrZ/OnsTiIlIF|
 			)
-			(checksum "55C95474EEE6BFA28099C40EE6009E36")
+			(checksum "CBE3A70B4C4D5F6A7953C281927E3B61")
 		)
 	)
 )

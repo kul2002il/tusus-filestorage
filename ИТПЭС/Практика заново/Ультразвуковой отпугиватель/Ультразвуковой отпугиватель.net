@@ -2,25 +2,25 @@
 	(version "E")
 	(design
 		(source "/home/ilia/MY_FILES/ТУСУР/ИТПЭС/Практика заново/Ультразвуковой отпугиватель/Ультразвуковой отпугиватель.kicad_sch")
-		(date "2026-11-24T13:06:19")
+		(date "2026-12-18T16:15:57")
 		(tool "Eeschema 10.0.8-10.0.8~ubuntu22.04.1")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title)
+				(title "Схема электрическая\\nпринципиальная")
 				(company)
 				(rev)
 				(date)
 				(source "Ультразвуковой отпугиватель.kicad_sch")
 				(comment
 					(number "1")
-					(value "")
+					(value "КУДР.75871.001 Э3")
 				)
 				(comment
 					(number "2")
-					(value "И.В. Кулманаков")
+					(value "")
 				)
 				(comment
 					(number "3")
