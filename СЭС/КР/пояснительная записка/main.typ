@@ -8,3 +8,4 @@
 #include "моделирование.typ"
 #include "conclusion.typ"
 #include "endnotes.typ"
+#include "приложениеА/приложениеА.typ"
