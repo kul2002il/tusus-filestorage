@@ -32,21 +32,29 @@
     equation-str = equation-str.replace(key + "Var", scope.at(key).name)
   }
 
-  let formula = result-name + " = " + equation-str + " = " + calculation-str + " = " + str(result-value)
+  let formula = result-name + " = " + equation-str + " = " + calculation-str + " = " + str(result-value).replace(".", ",")
 
-  let formula = eval(
+  let newScope = scope
+
+  for (key, _) in newScope {
+    newScope.at(key).value = str(newScope.at(key).at("value", default: "")).replace(".", ",")
+  }
+
+  let formula = box(eval(
     formula,
     mode: "math",
-    scope: scope
-  )
+    scope: newScope
+  ))
 
   (scope, formula)
 }
 
 #let print-var(var) = {
-  eval(
-    var.name + " = " + str(var.value),
-    mode: "math",
+  box(
+    eval(
+      var.name + " = " + str(var.value).replace(".", ","),
+      mode: "math",
+    )
   )
 }
 
