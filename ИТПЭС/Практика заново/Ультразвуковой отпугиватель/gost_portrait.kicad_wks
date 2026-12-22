@@ -554,4 +554,11 @@
 		(justify center)
 		(maxlen 119)
 	)
+	(tbtext "${COMMENT7}"
+		(name "text20:Text")
+		(pos 8.51 256.442 lbcorner)
+		(option page1only)
+		(rotate 90)
+		(justify center)
+	)
 )

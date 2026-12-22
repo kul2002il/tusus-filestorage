@@ -7,6 +7,7 @@
 	(title_block
 		(title "Схема электрическая\\nпринципиальная")
 		(comment 1 "КУДР.75871.001 Э3")
+		(comment 7 "КУДР.75871.001")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic_GOST:CONN_2"
@@ -22,35 +23,41 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "X"
+			(property "Reference" "X1"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
 			(property "Value" "CONN_2"
-				(at 0 -10.16 0)
+				(at -1.016 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 15.24 10.16 0)
+			(property "Footprint" "Connector_BarrelJack:BarrelJack_GCT_DCJ200-10-A_Horizontal"
+				(at 16.764 31.496 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
@@ -61,7 +68,9 @@
 				(hide yes)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
@@ -72,27 +81,46 @@
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
-			(property "PIN1" "1"
+			(property "PIN1" "+5В"
 				(at -5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
-			(property "PIN2" "2"
+			(property "PIN2" "GND"
 				(at -5.08 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 2.0066 2.0066)
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
+					)
+				)
+			)
+			(property "Наименование" "Соединитель электрический цилиндрический 5.5×2.1 мм"
+				(at -1.016 -26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 3.5 3.5)
+						(thickness 0.7)
+						(bold yes)
 					)
 				)
 			)
@@ -161,7 +189,7 @@
 					(at -5.08 5.08 0)
 					(effects
 						(font
-							(size 2.0066 2.0066)
+							(size 3.5 3.5)
 						)
 					)
 				)
@@ -169,7 +197,7 @@
 					(at 9.906 0 0)
 					(effects
 						(font
-							(size 2.0066 2.0066)
+							(size 3.5 3.5)
 						)
 					)
 				)
@@ -177,7 +205,7 @@
 					(at 9.906 -5.08 0)
 					(effects
 						(font
-							(size 2.0066 2.0066)
+							(size 3.5 3.5)
 						)
 					)
 				)
@@ -1684,7 +1712,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10кОм"
+		(property "Value" "2.2к"
 			(at 144.526 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1736,7 +1764,7 @@
 				)
 			)
 		)
-		(property "Наименование" "МЛТ-0,125-${Value}Ом"
+		(property "Наименование" "МЛТ-0,125-${Value}Ом ОЖ0.467.180 ТУ"
 			(at 140.97 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1801,7 +1829,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10кОм"
+		(property "Value" "30к"
 			(at 106.426 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1881,7 @@
 				)
 			)
 		)
-		(property "Наименование" "МЛТ-0,125-${Value}Ом"
+		(property "Наименование" "МЛТ-0,125-${Value}Ом ОЖ0.467.180 ТУ"
 			(at 102.87 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1918,7 +1946,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10кОм"
+		(property "Value" "910"
 			(at 55.88 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,7 +1998,7 @@
 				)
 			)
 		)
-		(property "Наименование" "МЛТ-0,125-${Value}Ом"
+		(property "Наименование" "МЛТ-0,125-${Value}Ом ОЖ0.467.180 ТУ"
 			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -2621,7 +2649,7 @@
 			)
 		)
 		(property "Value" "CONN_2"
-			(at 156.21 83.82 0)
+			(at 157.226 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2634,7 +2662,7 @@
 			)
 		)
 		(property "Footprint" "Connector_BarrelJack:BarrelJack_GCT_DCJ200-10-A_Horizontal"
-			(at 140.97 63.5 0)
+			(at 139.446 42.164 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2678,7 +2706,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2 2)
+					(size 3.5 3.5)
 					(thickness 0.7)
 					(bold yes)
 				)
@@ -2690,14 +2718,14 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2 2)
+					(size 3.5 3.5)
 					(thickness 0.7)
 					(bold yes)
 				)
 			)
 		)
 		(property "Наименование" "Соединитель электрический цилиндрический 5.5×2.1 мм"
-			(at 156.21 73.66 0)
+			(at 157.226 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2868,7 +2896,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10кОм"
+		(property "Value" "30к"
 			(at 126.746 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2920,7 +2948,7 @@
 				)
 			)
 		)
-		(property "Наименование" "МЛТ-0,125-${Value}Ом"
+		(property "Наименование" "МЛТ-0,125-${Value}Ом ОЖ0.467.180 ТУ"
 			(at 123.19 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3104,7 +3132,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10кОм"
+		(property "Value" "3.6к"
 			(at 87.376 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3156,7 +3184,7 @@
 				)
 			)
 		)
-		(property "Наименование" "МЛТ-0,125-${Value}Ом"
+		(property "Наименование" "МЛТ-0,125-${Value}Ом ОЖ0.467.180 ТУ"
 			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3207,32 +3235,32 @@
 		(file
 			(name "gost_portrait.kicad_wks")
 			(type worksheet)
-			(data |KLUv/WD/IW0pACZtjjkwb9QBigT2AfpfEvyAT7zAdYcHv6zZQZXJO8ku1NonL0QsQKnjfzIPjudv
-				KWWSKU26l/PEwEE7gyqGAHEAhgAqqehpdroFKriziZmT2KrGili0sCuTwdHVZpUYJbOJzEQEFTzR
-				2KEsmYkYpXNJeWV4LrmxqTCoVrXBqA5GasSuuLS6ITWVg2hVnMpLrfFBlclPlJRIROJhIGO20vIE
-				M6k0EcPxTBS7JIVFK24oEUkFMrP3tlpXlWGxASUiyRY4wGioTLWAEs+aXZ5LBU8kkElhVGKimKIZ
-				SnExUfmJMkO+x7yNJ3f4+LdBqOvt1iUva5/ZHeuur7N484M9ucN/jr+/ceu+P7a4t6Wd+7PbO/07
-				dn9u2/Rh8+fQ9Td2Xw6OdXHcUB61rkp6rv3XbZ4afuP3rRxYxqo83KKpHyEd39sn5ogJMj9Cpkoe
-				I2aHvtQgT5KEEWh0osSUOExQxKzQPCE0N7i2A/V3e/fH/VinxqDRBA1t0eU14SFh9DFDMjRPopA3
-				QRNThGi+l5xakfOhOpQIQ4fhm9sEjULzwk4aJSUv7KlLHvPE/JihSWJamI1FacWMcmhUMmOgQGrX
-				l1ySykKWHO3W190N9msnPbQocCFwkZKjjbWhO+7n1tv8Je7neGpuuu5Ny/q9/dI27d0nvef4cmFh
-				oLHGDdjcKx+RSOvSePr9CS4EYBg4MKC9NytkAAAgBGjrERBYYAjAgBBAQVDMEBNoBIJhf5j4dcjD
-				cyQ6dH9He87+mrsFgWKoQUmnZkakJEmSNgNBFSGKUMfOdKI4JINACIJgEMRhHEYikhEQRBQREmIE
-				hECBkGwdUaw6zDtD4WPrpc3lJR+qdTJM8oOahZhqyUW8em8OdViB1GruF7TnAnGpOxWSQ5WgbbLh
-				rmBQjLipOKAaQ3W5OQVIUfohHM4H2/zcOKNdgRqgunFurtmUaCUbM2V1rXc9TJJW85st+2d9xWMY
-				/aFeRDG7Ggv+09gI0nmqvNnxxMWC79+T//gAL424UqQ3n/3yrklwx8iI9D2XXp9ckZxvBCrCh+i/
-				FjtpY72hYw9EqUikSNuqJhCtuJFTA668pxMRu10OCl2I31z2gyFEA4dBitSjOC0uYgn0Yih/5AYY
-				5gyND7+7D3JMxCDfP0YKyc2ea8xBTc5u68ETO+/jS+bq1Bkt0C/4Pwi9AscIO/fy6N5XgYeWMVV1
-				h/3jEdT7w6eILrMskw4WRRVsIvJJBihrt9K/4DFKNAysUphxRMpiJzuYhnTR5QXzP11xiahgwPth
-				F/nl/oKq5FRxRRHawpzaHUohvLR+HLHFEDqqAhBhMay2gBsoOKuyPrzjjod/KWac6LNLX6MFscXJ
-				QB/tLnalJmHzL1vV0zC7bLLMvbIGGClS1Y3RdoO4iB4eWh5Z4O4PnhJBo2E1Fe6ffx9qW7e6nOdX
-				bo5HRgxEGNmXTD0AoWQJWChViy/VVAul1l8qB0zfObEph4YkEYcOiFlH5RbcbST+8Lw2m94HdKfa
-				haOCpKZjC6Y0gLheDABrS91+CIOFt9QDrZQpih/BUniGGL4pzqXHGuE4A4II7G0KjRk/Cukgz8LV
-				lx0fLDph/AzknvKVoeXwM1CpUmKwB5IP/soksWF3AtpnwPMskzOvDU5fqQPGAt4oCBDCYusacqcD
-				vzbYwqlYuvF3byb+1QECg16R+lwHnz0DkEP6FyzqOSQYnAPXtl8vqfvJwyMmfLENGmdBnjd6JDCv
-				JLqxX9IDM/U0eq6897/XrZ/OnsTiIlIF|
+			(data |KLUv/WCEIuUpABaukDkwb9QBigT2Afrf91mEfrwI/acAclmzczFK+8gu1NonL0QsQKnjfzIPjudv
+				KWWSKU2yO6vEwEE7gyqJAHQAiACainKVU/w0O90CFezhRJCT1+qmilesLkuT0dHVZpXXJEEUqYkI
+				Kpii0TNVUhOviseS0sr4WHKDQ11QK4pzTZ6M1Ihtcba6ITeUg1hRHcuz1viAAkmOKCsSyeTDQEbQ
+				smVKhkJtYqbzoehlyemKVeRUJBMLZGbvba0sCnTFBhXJBLTAQWYzaagFlQpYuz5zzwqyPpgKpjCR
+				SWFUYqKYIFOU4oKikiPKDPke8zaW3OHj3wahrrdXlrSqfWZ3rLu+7uLND7bkDv85/v7Grfv++OLe
+				l3Zujt1e6d+x+3Pbpg+bP4euv7H7dnQqiyNn+mhlUfJj7b9us9TwG79v7bgC79Ges7/mbtwgU0NG
+				PL63T8wRU2SGjExlHyOmhz5rkCUmYRQanSgxGQcJipgVmieI5gbXdqH+bu/+uB+r1Dg0mqChL7q8
+				Jj4kjELmSIZmCWTkSdDEFAEy3zOnVexwTJ6KhKHD8M1thkaieWEljXKS1vXU2cc8MUOmaJKYFmZf
+				UVZRox0alAQxCBNLt8bct/IzuP0Wsuxot77ubrBfO/bQogCGAEbKjjbWhu64n1tv82fcz7HU3HTd
+				k5b1e/vZNu3dx95zjLmwMNBY4wZs7paXTGRlaTz9/gQXAjAMHBjQ3psVMgAAEAK09QgILDAEYEAI
+				oCIoZggpNALBsD9I/Frk4TkSHboDgWWoMU2nZkakJEmSNgNBFSGKUMfOdKI4JINACIJgEARyHEYi
+				0ggIIooICTECISgQEnUM4Yivv2Y7Upx2mKeA/GO3TFuxJh9y62RE8oNsC80H3ot41W4OFbYCwZHY
+				57fnZXhUSx2O7+bj67ARrTA7jOipjKKiQbzcBAAkXaAhHMcHm/2jccawApkodYPaXBNTolU15uDq
+				GnRsMCStCTdn+2etxmMepEMdiLK4GnH8Z7Zx0vG2vPnxRMeC7t+Tf20KLw1cKY43/156zyS4YzZk
+				+15470muSM6bAhXjQ3DMn0/aWN7wsQdTKjspGm05CUQrbmT0AFcC0onWQZcWQkdBai6cwTDVQB6Q
+				ovkoRIsPWAKFHMq3uwHZnCHzoXb3WY5JGKN7YqQyuaECi2nX5MVtZTzx9T6kZD6OndEIFcHPQ+hB
+				HOsJuGeju1+FHNq8qfbc8m9HrB4APrUGybIPO7gXQ3BCJEcZAK9don+Pxwj5AFiCgOMHdYsFdhYM
+				5KLxFSx/OvkSkSKBF2N88vv9BXvJqR5qROgSVmoFKMXafD03YgsrdFQJIMKi2GxRIFDmrJp67p0+
+				EaSvmHeizxR9XRhkLq4I+mjXu2+bhE142YPeg+yyBzKNFR9NpBiiVIwWG8RH9CBpqcWC6P549A4a
+				PdQkiv280FDbrNWTPLXyHPwWYuyChX196+EOJUOWBapafKmmWig1hCV0xvTNik0dNSRLcOjUMRFU
+				LsHBDezdz6vWplcAUam/cAaQ1LqwglkO4KwXF4BIp23fhPHDO/ZzKz8i4t+wLM9wh8mKc+oxJDjO
+				EyACZ02heMbPQkTIGxj9fuJnuiWM0uG6Z3xjHnJ0GF6qrPD8A30GfGWBbGhciv4Z+uzIVxhNQcgd
+				de1FwHsFmUKr2FKd7Hfg9EWxcEKWlP4Nwjr/8ACNQd9J3aZJZi4vFCGdCybqHZIKnEnUsF9vqPvD
+				wzsTvt1mCzMjDwd9/ZpXEt3Yr+mBmnoaPUfe+9/r1k9jT0BxEakC|
 			)
-			(checksum "CBE3A70B4C4D5F6A7953C281927E3B61")
+			(checksum "58F31060E31BB2A88B807ECC62EDEAAB")
 		)
 	)
 )
