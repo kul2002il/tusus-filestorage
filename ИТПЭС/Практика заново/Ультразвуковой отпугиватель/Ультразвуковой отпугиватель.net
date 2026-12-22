@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/ilia/MY_FILES/ТУСУР/ИТПЭС/Практика заново/Ультразвуковой отпугиватель/Ультразвуковой отпугиватель.kicad_sch")
-		(date "2026-12-18T16:15:57")
+		(date "2026-12-22T14:42:03")
 		(tool "Eeschema 10.0.8-10.0.8~ubuntu22.04.1")
 		(sheet
 			(number "1")
@@ -40,7 +40,7 @@
 				)
 				(comment
 					(number "7")
-					(value "")
+					(value "КУДР.75871.001")
 				)
 				(comment
 					(number "8")
@@ -180,11 +180,11 @@
 		)
 		(comp
 			(ref "R1")
-			(value "10кОм")
+			(value "910")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(fields
 				(field
-					(name "Наименование") "МЛТ-0,125-10кОмОм")
+					(name "Наименование") "МЛТ-0,125-910Ом ОЖ0.467.180 ТУ")
 				(field
 					(name "Тип") "Резисторы")
 				(field
@@ -203,7 +203,7 @@
 			)
 			(property
 				(name "Наименование")
-				(value "МЛТ-0,125-10кОмОм")
+				(value "МЛТ-0,125-910Ом ОЖ0.467.180 ТУ")
 			)
 			(property
 				(name "Тип")
@@ -307,11 +307,11 @@
 		)
 		(comp
 			(ref "R3")
-			(value "10кОм")
+			(value "3.6к")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(fields
 				(field
-					(name "Наименование") "МЛТ-0,125-10кОмОм")
+					(name "Наименование") "МЛТ-0,125-3.6кОм ОЖ0.467.180 ТУ")
 				(field
 					(name "Тип") "Резисторы")
 				(field
@@ -330,7 +330,7 @@
 			)
 			(property
 				(name "Наименование")
-				(value "МЛТ-0,125-10кОмОм")
+				(value "МЛТ-0,125-3.6кОм ОЖ0.467.180 ТУ")
 			)
 			(property
 				(name "Тип")
@@ -369,11 +369,11 @@
 		)
 		(comp
 			(ref "R4")
-			(value "10кОм")
+			(value "30к")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(fields
 				(field
-					(name "Наименование") "МЛТ-0,125-10кОмОм")
+					(name "Наименование") "МЛТ-0,125-30кОм ОЖ0.467.180 ТУ")
 				(field
 					(name "Тип") "Резисторы")
 				(field
@@ -392,7 +392,7 @@
 			)
 			(property
 				(name "Наименование")
-				(value "МЛТ-0,125-10кОмОм")
+				(value "МЛТ-0,125-30кОм ОЖ0.467.180 ТУ")
 			)
 			(property
 				(name "Тип")
@@ -431,11 +431,11 @@
 		)
 		(comp
 			(ref "R5")
-			(value "10кОм")
+			(value "30к")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(fields
 				(field
-					(name "Наименование") "МЛТ-0,125-10кОмОм")
+					(name "Наименование") "МЛТ-0,125-30кОм ОЖ0.467.180 ТУ")
 				(field
 					(name "Тип") "Резисторы")
 				(field
@@ -454,7 +454,7 @@
 			)
 			(property
 				(name "Наименование")
-				(value "МЛТ-0,125-10кОмОм")
+				(value "МЛТ-0,125-30кОм ОЖ0.467.180 ТУ")
 			)
 			(property
 				(name "Тип")
@@ -493,11 +493,11 @@
 		)
 		(comp
 			(ref "R6")
-			(value "10кОм")
+			(value "2.2к")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(fields
 				(field
-					(name "Наименование") "МЛТ-0,125-10кОмОм")
+					(name "Наименование") "МЛТ-0,125-2.2кОм ОЖ0.467.180 ТУ")
 				(field
 					(name "Тип") "Резисторы")
 				(field
@@ -516,7 +516,7 @@
 			)
 			(property
 				(name "Наименование")
-				(value "МЛТ-0,125-10кОмОм")
+				(value "МЛТ-0,125-2.2кОм ОЖ0.467.180 ТУ")
 			)
 			(property
 				(name "Тип")
@@ -879,12 +879,11 @@
 			)
 			(fields
 				(field
-					(name "Reference") "X")
+					(name "Reference") "X1")
 				(field
 					(name "Value") "CONN_2")
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Connector_BarrelJack:BarrelJack_GCT_DCJ200-10-A_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -892,9 +891,11 @@
 					(name "Description")
 				)
 				(field
-					(name "PIN1") "1")
+					(name "PIN1") "+5В")
 				(field
-					(name "PIN2") "2")
+					(name "PIN2") "GND")
+				(field
+					(name "Наименование") "Соединитель электрический цилиндрический 5.5×2.1 мм")
 			)
 			(pins
 				(pin
