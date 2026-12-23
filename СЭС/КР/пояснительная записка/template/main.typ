@@ -1,3 +1,4 @@
+#import "calculations.typ": *
 #import "equation.typ": *
 #import "endnotes.typ": *
 #import "headings.typ": *
