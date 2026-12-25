@@ -1432,6 +1432,202 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Simulation_SPICE:D"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode for simulation or PCB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Params" "rs=50m cjo=10p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "simulation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Simulation_SPICE:OPAMP"
 			(pin_names
 				(offset 0.254)
@@ -2215,6 +2411,392 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Rotary_1x4_MP"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Rotary_1x4_MP"
+				(at 8.89 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Rotary switch 1x4, SP4T with mount point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Rotary switch 1x4 SP4T"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Rotary_1x4_MP_0_1"
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.7432 0.508) (xy 0.2032 3.9624)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.9526 2.2225)
+					(mid 0.154 0.449)
+					(end -0.3176 -1.5875)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy -0.3176 -0.6985)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy -0.3176 -1.5875)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy 0.4444 -1.0795)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.3174 -1.5875) (xy 0.3174 -1.5875)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.635 4.445)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 2.54 5.08) (xy 2.54 4.445) (xy 1.27 4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Rotary_1x4_MP_1_1"
+				(polyline
+					(pts
+						(xy -5.08 6.35) (xy 5.08 6.35) (xy 5.08 -5.08) (xy -5.08 -5.08) (xy -5.08 6.35) (xy -5.08 6.35)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GNDD"
 			(power global)
 			(pin_numbers
@@ -2609,8 +3191,8 @@
 		)
 	)
 	(rectangle
-		(start 191.77 163.83)
-		(end 248.92 226.06)
+		(start 179.07 163.83)
+		(end 236.22 226.06)
 		(stroke
 			(width 0)
 			(type dash_dot)
@@ -2634,7 +3216,7 @@
 	)
 	(rectangle
 		(start 100.33 50.8)
-		(end 193.04 111.76)
+		(end 185.42 111.76)
 		(stroke
 			(width 0)
 			(type dash_dot)
@@ -2645,7 +3227,7 @@
 		(uuid "588cc650-721d-4633-9942-2910e1229613")
 	)
 	(rectangle
-		(start 259.08 140.97)
+		(start 269.24 140.97)
 		(end 351.79 226.06)
 		(stroke
 			(width 0)
@@ -2670,7 +3252,7 @@
 	)
 	(rectangle
 		(start 199.39 50.8)
-		(end 265.43 111.76)
+		(end 265.43 119.38)
 		(stroke
 			(width 0)
 			(type dash_dot)
@@ -2682,7 +3264,7 @@
 	)
 	(text "Усилитель напряжения"
 		(exclude_from_sim no)
-		(at 247.65 166.37 0)
+		(at 234.95 166.37 0)
 		(effects
 			(font
 				(size 2.5 2.5)
@@ -2726,7 +3308,7 @@
 	)
 	(text "Делитель интегрируемого напряжения"
 		(exclude_from_sim no)
-		(at 191.262 53.34 0)
+		(at 183.896 53.594 0)
 		(effects
 			(font
 				(size 2.5 2.5)
@@ -2753,10 +3335,16 @@
 		(uuid "021eb3b3-2a0e-470a-8739-a6028d98046b")
 	)
 	(junction
-		(at 187.96 81.28)
+		(at 179.07 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1085d785-b1b5-49d3-9648-dd6b44cd7ae1")
+	)
+	(junction
+		(at 340.36 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16d4319e-9af2-4197-91b8-f1f25eb60cf8")
 	)
 	(junction
 		(at 36.83 68.58)
@@ -2765,7 +3353,7 @@
 		(uuid "1c453528-46f6-4782-a1c0-4cc7ce7a219a")
 	)
 	(junction
-		(at 218.44 215.9)
+		(at 205.74 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e823f13-0ef5-4259-b2ab-517920c5a029")
@@ -2783,12 +3371,6 @@
 		(uuid "31b42d5f-c888-42b4-9273-2a179f07bd71")
 	)
 	(junction
-		(at 240.03 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a20d8bd-2bd0-4284-97c8-c31ad09ceef8")
-	)
-	(junction
 		(at 331.47 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2801,10 +3383,10 @@
 		(uuid "51eba066-91c0-4d34-a404-ca775e608810")
 	)
 	(junction
-		(at 270.51 77.47)
+		(at 322.58 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5aeaff6d-ea76-44f4-b00b-898766474e08")
+		(uuid "527b6b4c-46d2-48f7-bde1-398ba69dd5d3")
 	)
 	(junction
 		(at 204.47 81.28)
@@ -2819,7 +3401,7 @@
 		(uuid "6af2100b-51f9-4ea7-819d-d903f5b8837b")
 	)
 	(junction
-		(at 135.89 76.2)
+		(at 130.81 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72c67ceb-fd93-4d14-bd67-e9211a9fe389")
@@ -2835,6 +3417,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85c5d8d2-f7a5-45cc-a6b7-9ab27e66d386")
+	)
+	(junction
+		(at 240.03 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8732d036-fd34-4fd5-a833-2012cdfcb56a")
 	)
 	(junction
 		(at 295.91 77.47)
@@ -2855,19 +3443,13 @@
 		(uuid "8e965a98-0df3-458e-b3c4-ccdaf18d3146")
 	)
 	(junction
-		(at 335.28 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94223d14-3dbc-4c4f-9b64-c0966fce7102")
-	)
-	(junction
 		(at 346.71 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98ce7b62-6b2e-4dc0-8b67-e228a117e450")
 	)
 	(junction
-		(at 243.84 215.9)
+		(at 231.14 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9fa03f81-8e3f-4cd9-a83a-24d78a3d3574")
@@ -2891,16 +3473,22 @@
 		(uuid "ac49baaa-8b09-486c-ad04-69601349f088")
 	)
 	(junction
-		(at 322.58 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba0cde68-7fd1-4196-8e01-d393168f47eb")
-	)
-	(junction
-		(at 157.48 78.74)
+		(at 152.4 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbd135bd-bcff-42d4-b3f0-4131062fbc29")
+	)
+	(junction
+		(at 270.51 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdb4e582-f7c2-4a82-a8e1-a3ba224a8720")
+	)
+	(junction
+		(at 240.03 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8257166-f5bd-4bfa-ac99-73fa44f95d36")
 	)
 	(junction
 		(at 59.69 68.58)
@@ -2944,13 +3532,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 218.44) (xy 129.54 218.44)
+			(xy 130.81 218.44) (xy 129.54 218.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "021d98cb-fd15-4221-b679-06974938cfe8")
+	)
+	(wire
+		(pts
+			(xy 316.23 180.34) (xy 322.58 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02501190-2d77-4a6c-911f-61cc77b3f829")
 	)
 	(wire
 		(pts
@@ -2964,7 +3562,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 187.96) (xy 238.76 187.96)
+			(xy 231.14 187.96) (xy 226.06 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3004,7 +3602,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 68.58) (xy 361.95 77.47)
+			(xy 361.95 63.5) (xy 361.95 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3014,7 +3612,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 99.06) (xy 187.96 81.28)
+			(xy 179.07 99.06) (xy 179.07 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3054,16 +3652,6 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 180.34) (xy 322.58 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d213680-75f1-4256-8494-02d4304dc547")
-	)
-	(wire
-		(pts
 			(xy 83.82 87.63) (xy 77.47 87.63)
 		)
 		(stroke
@@ -3074,7 +3662,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 187.96) (xy 243.84 215.9)
+			(xy 231.14 187.96) (xy 231.14 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3104,17 +3692,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 77.47) (xy 278.13 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260ebe8c-e2e8-4d6c-9c48-0c86a7450be8")
-	)
-	(wire
-		(pts
-			(xy 135.89 213.36) (xy 95.25 213.36)
+			(xy 130.81 213.36) (xy 95.25 213.36)
 		)
 		(stroke
 			(width 0)
@@ -3124,17 +3702,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 100.33) (xy 295.91 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d9be6a5-1718-4c41-b698-2023532eae73")
-	)
-	(wire
-		(pts
-			(xy 157.48 78.74) (xy 157.48 80.01)
+			(xy 152.4 78.74) (xy 152.4 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3164,7 +3732,17 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 68.58) (xy 331.47 77.47)
+			(xy 361.95 95.25) (xy 361.95 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "341a4568-aca5-4119-a75e-59c932a19435")
+	)
+	(wire
+		(pts
+			(xy 331.47 63.5) (xy 331.47 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3184,16 +3762,6 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 77.47) (xy 331.47 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e9a49fa-2d5a-4e27-894f-9274a6aca1ea")
-	)
-	(wire
-		(pts
 			(xy 260.35 72.39) (xy 260.35 77.47)
 		)
 		(stroke
@@ -3204,7 +3772,37 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 171.45) (xy 322.58 180.34)
+			(xy 403.86 77.47) (xy 403.86 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fa1921d-d3a4-41f8-9cba-3fd81bd7177d")
+	)
+	(wire
+		(pts
+			(xy 245.11 97.79) (xy 251.46 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431dcb71-6a3a-443f-b16e-0911bf3c09a0")
+	)
+	(wire
+		(pts
+			(xy 322.58 163.83) (xy 327.66 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "440875d4-f734-4e0b-9cb4-eb49bc218370")
+	)
+	(wire
+		(pts
+			(xy 322.58 163.83) (xy 322.58 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3214,23 +3812,13 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 97.79) (xy 222.25 102.87)
+			(xy 222.25 97.79) (xy 222.25 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "454284a6-ed47-4640-bd12-562cf146acaf")
-	)
-	(wire
-		(pts
-			(xy 322.58 180.34) (xy 316.23 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4626cdcd-486c-4a12-bf4f-29bb6923b2e5")
 	)
 	(wire
 		(pts
@@ -3244,7 +3832,17 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 97.79) (xy 237.49 100.33)
+			(xy 245.11 106.68) (xy 245.11 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4931de78-6601-4dec-89ad-cbf66f0d9d78")
+	)
+	(wire
+		(pts
+			(xy 237.49 97.79) (xy 237.49 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3274,7 +3872,27 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 83.82) (xy 170.18 99.06)
+			(xy 331.47 77.47) (xy 331.47 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2cd651-493c-4c4a-a9fa-1fb36abc59ec")
+	)
+	(wire
+		(pts
+			(xy 295.91 77.47) (xy 295.91 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50530649-82e0-4e3a-99df-b91cc13426f4")
+	)
+	(wire
+		(pts
+			(xy 161.29 83.82) (xy 161.29 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3284,7 +3902,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 190.5) (xy 223.52 190.5)
+			(xy 205.74 190.5) (xy 210.82 190.5)
 		)
 		(stroke
 			(width 0)
@@ -3294,7 +3912,27 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 76.2) (xy 135.89 78.74)
+			(xy 322.58 180.34) (xy 322.58 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53e9b5ed-22cc-4f30-af9a-a030671e8ac8")
+	)
+	(wire
+		(pts
+			(xy 340.36 185.42) (xy 340.36 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574055af-696a-45d5-90a8-908b19be6f20")
+	)
+	(wire
+		(pts
+			(xy 130.81 76.2) (xy 130.81 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3304,7 +3942,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 222.25) (xy 218.44 215.9)
+			(xy 205.74 222.25) (xy 205.74 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3314,7 +3952,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 100.33) (xy 245.11 100.33)
+			(xy 237.49 109.22) (xy 245.11 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3334,7 +3972,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 81.28) (xy 204.47 81.28)
+			(xy 179.07 81.28) (xy 204.47 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3361,6 +3999,16 @@
 			(type default)
 		)
 		(uuid "6779ea4b-c13c-44a5-8e3a-9031d9e17fd9")
+	)
+	(wire
+		(pts
+			(xy 146.05 215.9) (xy 182.88 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67f1769e-e598-40d7-87ae-c90129dfacf8")
 	)
 	(wire
 		(pts
@@ -3404,7 +4052,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 105.41) (xy 245.11 105.41)
+			(xy 205.74 114.3) (xy 245.11 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3424,7 +4072,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 177.8) (xy 300.99 177.8)
+			(xy 287.02 177.8) (xy 300.99 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3434,7 +4082,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 97.79) (xy 205.74 105.41)
+			(xy 205.74 97.79) (xy 205.74 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3444,17 +4092,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 77.47) (xy 361.95 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78bc0b52-d549-45db-b3a1-884cee817789")
-	)
-	(wire
-		(pts
-			(xy 170.18 83.82) (xy 171.45 83.82)
+			(xy 161.29 83.82) (xy 162.56 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3464,7 +4102,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 78.74) (xy 171.45 78.74)
+			(xy 152.4 78.74) (xy 162.56 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3474,7 +4112,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 81.28) (xy 135.89 105.41)
+			(xy 130.81 81.28) (xy 130.81 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3484,7 +4122,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 99.06) (xy 187.96 99.06)
+			(xy 161.29 99.06) (xy 179.07 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3514,17 +4152,17 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 77.47) (xy 403.86 135.89)
+			(xy 240.03 87.63) (xy 251.46 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8cbfe8ff-4b57-4df8-aff6-d67afadf489b")
+		(uuid "8b6bc1b2-d148-40ef-a840-7e0535eba819")
 	)
 	(wire
 		(pts
-			(xy 222.25 102.87) (xy 245.11 102.87)
+			(xy 222.25 111.76) (xy 245.11 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3574,7 +4212,27 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 77.47) (xy 260.35 102.87)
+			(xy 295.91 95.25) (xy 295.91 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "950912fe-469d-44ef-8dc7-26527b2f3e1d")
+	)
+	(wire
+		(pts
+			(xy 322.58 194.31) (xy 327.66 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "958e0bc7-4000-4e3b-9687-156b767b0fc7")
+	)
+	(wire
+		(pts
+			(xy 260.35 77.47) (xy 260.35 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3604,16 +4262,6 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 100.33) (xy 361.95 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0a02f94-4d2a-4c19-b9d4-ff4bff4dc3ca")
-	)
-	(wire
-		(pts
 			(xy 331.47 53.34) (xy 346.71 53.34)
 		)
 		(stroke
@@ -3624,7 +4272,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 81.28) (xy 187.96 81.28)
+			(xy 177.8 81.28) (xy 179.07 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3674,7 +4322,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 185.42) (xy 223.52 185.42)
+			(xy 205.74 185.42) (xy 210.82 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3704,13 +4352,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 215.9) (xy 36.83 215.9)
+			(xy 130.81 215.9) (xy 36.83 215.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bc52d243-0a93-4fc8-8e7a-6345fc269d63")
+	)
+	(wire
+		(pts
+			(xy 331.47 95.25) (xy 331.47 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2407d48-8449-46ea-80eb-4837fe56696b")
 	)
 	(wire
 		(pts
@@ -3724,7 +4382,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 190.5) (xy 218.44 215.9)
+			(xy 205.74 190.5) (xy 205.74 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3744,7 +4402,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 215.9) (xy 223.52 215.9)
+			(xy 200.66 215.9) (xy 210.82 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3754,7 +4412,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 68.58) (xy 295.91 77.47)
+			(xy 295.91 63.5) (xy 295.91 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3764,7 +4422,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 180.34) (xy 349.25 180.34)
+			(xy 340.36 180.34) (xy 349.25 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3774,7 +4432,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 76.2) (xy 135.89 76.2)
+			(xy 129.54 76.2) (xy 130.81 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3784,17 +4442,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 77.47) (xy 295.91 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cacfe30f-79bf-459f-b11c-0c0c733fc873")
-	)
-	(wire
-		(pts
-			(xy 135.89 105.41) (xy 124.46 105.41)
+			(xy 130.81 105.41) (xy 124.46 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3814,7 +4462,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 78.74) (xy 157.48 78.74)
+			(xy 146.05 78.74) (xy 152.4 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3834,7 +4482,7 @@
 	)
 	(polyline
 		(pts
-			(xy 143.51 83.82) (xy 143.51 210.82)
+			(xy 138.43 83.82) (xy 138.43 210.82)
 		)
 		(stroke
 			(width 0)
@@ -3864,16 +4512,6 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 100.33) (xy 331.47 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ded6e44d-73df-4fec-8a40-a2069ac73eb8")
-	)
-	(wire
-		(pts
 			(xy 123.19 85.09) (xy 123.19 87.63)
 		)
 		(stroke
@@ -3884,7 +4522,17 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 222.25) (xy 218.44 222.25)
+			(xy 270.51 77.47) (xy 278.13 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f94f2d-1017-46d8-a44f-d4a716221b89")
+	)
+	(wire
+		(pts
+			(xy 219.71 222.25) (xy 205.74 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3894,7 +4542,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 215.9) (xy 300.99 215.9)
+			(xy 299.72 215.9) (xy 300.99 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3934,13 +4582,33 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 215.9) (xy 278.13 215.9)
+			(xy 228.6 215.9) (xy 281.94 215.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f7b02247-9608-41a7-a154-ad9fbdd8a859")
+	)
+	(wire
+		(pts
+			(xy 361.95 77.47) (xy 361.95 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98f60b2-b779-4263-9039-ab9f8b3c124d")
+	)
+	(wire
+		(pts
+			(xy 340.36 172.72) (xy 340.36 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb4453c7-fa0b-4412-ab99-aeb62891b0f9")
 	)
 	(wire
 		(pts
@@ -3952,15 +4620,15 @@
 		)
 		(uuid "fb744d04-c976-45ff-a803-3de41260f096")
 	)
-	(wire
-		(pts
-			(xy 195.58 215.9) (xy 151.13 215.9)
+	(label "devider"
+		(at 187.96 81.28 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff98aefa-7cea-4911-a5dd-538bd9d63704")
+		(uuid "2e286fff-5af3-4569-806a-647626c537fa")
 	)
 	(label "triangular"
 		(at 270.51 36.83 180)
@@ -3971,6 +4639,16 @@
 			(justify right bottom)
 		)
 		(uuid "3d69913e-d41f-4a04-82c1-f0c41a237454")
+	)
+	(label "AfterVoltageAmplifier"
+		(at 266.7 215.9 180)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cf60f17-8f7b-441a-8092-68ca42f2b265")
 	)
 	(label "output"
 		(at 355.6 180.34 0)
@@ -3992,6 +4670,16 @@
 		)
 		(uuid "bc91ee16-3abf-4005-b705-25f5cabbd5f0")
 	)
+	(label "BeforeVoltageAmplifier"
+		(at 176.53 215.9 180)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify right bottom)
+		)
+		(uuid "c55c1344-c289-44c7-a8f1-674f23c8e9f0")
+	)
 	(label "square"
 		(at 90.17 87.63 0)
 		(effects
@@ -4004,7 +4692,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 287.02 215.9 0)
+		(at 290.83 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4015,7 +4703,7 @@
 		(fields_autoplaced yes)
 		(uuid "003a7568-3d1c-4be5-abf6-2d31be2acbda")
 		(property "Reference" "R16"
-			(at 287.02 207.01 0)
+			(at 290.83 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4025,8 +4713,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 287.02 210.82 0)
-			(hide yes)
+			(at 290.83 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4036,7 +4723,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 284.48 215.265 0)
+			(at 288.29 215.265 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4047,7 +4734,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 287.655 220.345 0)
+			(at 291.465 220.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4058,7 +4745,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 287.02 215.9 0)
+			(at 290.83 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4069,7 +4756,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 287.02 215.9 0)
+			(at 290.83 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4080,7 +4767,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 287.02 215.9 0)
+			(at 290.83 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4107,7 +4794,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Rotary_1x3_MP")
-		(at 143.51 215.9 0)
+		(at 138.43 215.9 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4118,7 +4805,7 @@
 		(dnp no)
 		(uuid "02739846-fc43-4006-a897-a44bbcbc61d6")
 		(property "Reference" "SA1.2"
-			(at 148.082 208.28 0)
+			(at 143.002 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4128,7 +4815,7 @@
 			)
 		)
 		(property "Value" "SW_Rotary_1x3_MP"
-			(at 143.51 208.28 0)
+			(at 138.43 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4139,7 +4826,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 224.79 0)
+			(at 138.43 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +4837,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 227.33 0)
+			(at 138.43 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4161,7 +4848,7 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x3, SP3T with mount point"
-			(at 143.51 215.9 0)
+			(at 138.43 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4172,7 +4859,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 143.51 215.9 0)
+			(at 138.43 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4183,7 +4870,7 @@
 			)
 		)
 		(property "Sim.Pins" "2=+ 4=-"
-			(at 143.51 215.9 0)
+			(at 138.43 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4194,7 +4881,7 @@
 			)
 		)
 		(property "Sim.Params" "r=0.01"
-			(at 143.51 215.9 0)
+			(at 138.43 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4230,7 +4917,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 204.47 215.9 0)
+		(at 191.77 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4241,7 +4928,7 @@
 		(fields_autoplaced yes)
 		(uuid "037964df-b806-4ed2-a4f5-bf21fd8e98c4")
 		(property "Reference" "R8"
-			(at 204.47 207.01 0)
+			(at 191.77 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4250,9 +4937,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 204.47 210.82 0)
-			(hide yes)
+		(property "Value" "15.55k"
+			(at 191.77 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4262,7 +4948,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 215.265 0)
+			(at 189.23 215.265 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4273,7 +4959,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.105 220.345 0)
+			(at 192.405 220.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4284,7 +4970,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 204.47 215.9 0)
+			(at 191.77 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4295,7 +4981,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 204.47 215.9 0)
+			(at 191.77 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,7 +4992,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 204.47 215.9 0)
+			(at 191.77 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4411,130 +5097,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Rotary_1x3_MP")
-		(at 252.73 102.87 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "067ff4e5-3b3d-4e8c-b8dd-3aae4f10f16d")
-		(property "Reference" "SA2"
-			(at 252.73 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Value" "SW_Rotary_1x3_MP"
-			(at 252.73 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rotary switch 1x3, SP3T with mount point"
-			(at 252.73 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "R"
-			(at 252.73 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "2=+ 4=-"
-			(at 252.73 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "r=0.01"
-			(at 252.73 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dada7e17-c687-438a-88c7-d8b5d1099202")
-		)
-		(pin "2"
-			(uuid "c1b62a86-f877-47ac-9cd7-5b3d388ee1c2")
-		)
-		(pin "3"
-			(uuid "0df4a720-ccc7-4b89-8aa6-229f4557b391")
-		)
-		(pin "4"
-			(uuid "effcd9eb-dec2-4474-b9a6-7bee642c3960")
-		)
-		(pin "MP"
-			(uuid "7e44d3d2-ee8f-464e-af64-b236cf953ca3")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "SA2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device_GOST:R")
 		(at 311.15 93.98 90)
 		(unit 1)
@@ -4557,9 +5119,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "97.48k"
 			(at 314.96 95.885 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4641,7 +5202,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 151.13 81.28 0)
+		(at 146.05 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4652,7 +5213,7 @@
 		(fields_autoplaced yes)
 		(uuid "07e4c732-e238-409b-832c-e49e0437fc60")
 		(property "Reference" "#PWR07"
-			(at 151.13 87.63 0)
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4663,7 +5224,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 151.13 85.09 0)
+			(at 146.05 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +5235,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 81.28 0)
+			(at 146.05 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +5246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 81.28 0)
+			(at 146.05 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +5257,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 151.13 81.28 0)
+			(at 146.05 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4720,7 +5281,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 271.78 151.13 0)
+		(at 280.67 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4731,7 +5292,7 @@
 		(fields_autoplaced yes)
 		(uuid "09c3af8b-79e2-4f8f-975a-2648aded8edc")
 		(property "Reference" "#PWR018"
-			(at 271.78 154.94 0)
+			(at 280.67 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,7 +5303,7 @@
 			)
 		)
 		(property "Value" "+E"
-			(at 271.78 146.05 0)
+			(at 280.67 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +5314,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 151.13 0)
+			(at 280.67 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +5325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 151.13 0)
+			(at 280.67 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4775,7 +5336,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 271.78 151.13 0)
+			(at 280.67 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +5360,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 335.28 162.56 0)
+		(at 340.36 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4810,7 +5371,7 @@
 		(fields_autoplaced yes)
 		(uuid "125dec99-1ca8-437a-a0b0-7218140642e6")
 		(property "Reference" "#PWR026"
-			(at 335.28 166.37 0)
+			(at 340.36 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4821,7 +5382,7 @@
 			)
 		)
 		(property "Value" "+E"
-			(at 335.28 157.48 0)
+			(at 340.36 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,7 +5393,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 335.28 162.56 0)
+			(at 340.36 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4843,7 +5404,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 162.56 0)
+			(at 340.36 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,7 +5415,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 335.28 162.56 0)
+			(at 340.36 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4877,143 +5438,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:OPAMP")
-		(at 179.07 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "127baf38-4f4a-4675-abbe-c009ee630786")
-		(property "Reference" "DA2"
-			(at 187.96 76.8786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Value" "${SIM.PARAMS}"
-			(at 187.96 78.7836 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" "Operational amplifier, single"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Name" "kicad_builtin_opamp"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "1a203eb3-2001-44c5-b274-f0bece1dfc86")
-		)
-		(pin "4"
-			(uuid "173fa495-af21-48a0-8c3a-97ca35edb90c")
-		)
-		(pin "5"
-			(uuid "552a3387-95d9-4e1c-8538-1cd4310ee3f5")
-		)
-		(pin "2"
-			(uuid "21e62d4e-d8de-4228-9a65-e8dbfbd73b5b")
-		)
-		(pin "1"
-			(uuid "9f250da0-1378-40c8-be64-4ad9145c5326")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "DA2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
-		(at 218.44 185.42 0)
+		(at 205.74 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5024,7 +5450,7 @@
 		(fields_autoplaced yes)
 		(uuid "13309655-927b-4766-8508-2e36b502a51d")
 		(property "Reference" "#PWR012"
-			(at 218.44 191.77 0)
+			(at 205.74 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +5461,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 218.44 189.23 0)
+			(at 205.74 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5046,7 +5472,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 185.42 0)
+			(at 205.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5057,7 +5483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 185.42 0)
+			(at 205.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5068,7 +5494,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 218.44 185.42 0)
+			(at 205.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,7 +5686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ec67340-20cc-4843-927c-9e68039faf62")
-		(property "Reference" "C?"
+		(property "Reference" "C2"
 			(at 242.57 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5273,7 +5699,6 @@
 		)
 		(property "Value" "10n"
 			(at 242.57 94.615 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5347,7 +5772,7 @@
 		(instances
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "C?")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -5434,7 +5859,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Rotary_1x3_MP")
-		(at 143.51 78.74 0)
+		(at 138.43 78.74 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5446,7 +5871,7 @@
 		(fields_autoplaced yes)
 		(uuid "21a61223-4d28-46e5-9502-7775336bd353")
 		(property "Reference" "SA1.1"
-			(at 143.51 71.12 0)
+			(at 138.43 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5456,7 +5881,7 @@
 			)
 		)
 		(property "Value" "SW_Rotary_1x3_MP"
-			(at 143.51 71.12 0)
+			(at 138.43 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5467,7 +5892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 87.63 0)
+			(at 138.43 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,7 +5903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 90.17 0)
+			(at 138.43 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5489,7 +5914,7 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x3, SP3T with mount point"
-			(at 143.51 78.74 0)
+			(at 138.43 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5500,7 +5925,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 143.51 78.74 0)
+			(at 138.43 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5511,7 +5936,7 @@
 			)
 		)
 		(property "Sim.Pins" "2=+ 4=-"
-			(at 143.51 78.74 0)
+			(at 138.43 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5522,7 +5947,7 @@
 			)
 		)
 		(property "Sim.Params" "r=0.01"
-			(at 143.51 78.74 0)
+			(at 138.43 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5557,110 +5982,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 361.95 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "24532654-287c-4470-bab9-e343428fa392")
-		(property "Reference" "VD7"
-			(at 365.76 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VD"
-			(at 356.87 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 361.95 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 361.95 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 361.95 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 361.95 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 361.95 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c1d27fa-3185-4679-a5d1-64b8941c6586")
-		)
-		(pin "2"
-			(uuid "acd6bccb-2b12-4496-adaf-a824c2d30cd9")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device_GOST:R")
 		(at 311.15 62.23 90)
 		(unit 1)
@@ -5683,9 +6004,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "97.48k"
 			(at 314.96 64.135 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5767,7 +6087,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:VT_NPN_BCE")
-		(at 331.47 171.45 0)
+		(at 336.55 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5778,7 +6098,7 @@
 		(fields_autoplaced yes)
 		(uuid "295a395d-e723-40a5-ac0b-86e6488a2c37")
 		(property "Reference" "VT1"
-			(at 339.09 171.45 0)
+			(at 344.17 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5789,7 +6109,7 @@
 			)
 		)
 		(property "Value" "VT_NPN_BCE"
-			(at 331.47 184.15 0)
+			(at 344.17 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5797,10 +6117,11 @@
 				(font
 					(size 2.0066 2.0066)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 332.2828 171.45 0)
+			(at 337.3628 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5811,7 +6132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 332.2828 171.45 0)
+			(at 337.3628 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5822,7 +6143,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 331.47 171.45 0)
+			(at 336.55 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5833,7 +6154,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 331.47 171.45 0)
+			(at 336.55 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5844,7 +6165,7 @@
 			)
 		)
 		(property "Sim.Type" "VBIC"
-			(at 331.47 171.45 0)
+			(at 336.55 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5855,7 +6176,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=C 3=E"
-			(at 331.47 171.45 0)
+			(at 336.55 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +6229,6 @@
 		)
 		(property "Value" "15"
 			(at 110.49 266.6727 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6001,110 +6321,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 295.91 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2bd5c462-6119-4686-9925-2596af3f4ee7")
-		(property "Reference" "VD3"
-			(at 299.72 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VD"
-			(at 290.83 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 295.91 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 295.91 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 295.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 295.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 295.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84f94894-1711-4d69-92b1-8d4c74da16a6")
-		)
-		(pin "2"
-			(uuid "ab319225-2d6d-4832-a919-6440c6dbfef7")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device_GOST:R")
 		(at 377.19 62.23 90)
 		(unit 1)
@@ -6127,9 +6343,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "7.44k"
 			(at 381 64.135 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6369,7 +6584,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 260.35 105.41 0)
+		(at 260.35 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6380,7 +6595,7 @@
 		(fields_autoplaced yes)
 		(uuid "313138a0-6c19-4c68-bffe-82c8924ef38f")
 		(property "Reference" "#PWR037"
-			(at 260.35 111.76 0)
+			(at 260.35 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6391,7 +6606,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 260.35 109.22 0)
+			(at 260.35 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6402,7 +6617,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 105.41 0)
+			(at 260.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6413,7 +6628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 105.41 0)
+			(at 260.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +6639,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 260.35 105.41 0)
+			(at 260.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6526,6 +6741,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:D")
+		(at 361.95 59.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "361b4864-d0fa-4880-8ed9-879537d7a901")
+		(property "Reference" "D5"
+			(at 364.49 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 364.49 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 361.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7dad872d-e0f9-4598-9de6-b4b8abebb920")
+		)
+		(pin "1"
+			(uuid "67e22084-9ae9-43f8-a0f0-e8eb2137fadb")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 311.15 85.09 0)
 		(mirror x)
@@ -6605,6 +6935,133 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Rotary_1x4_MP")
+		(at 252.73 111.76 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ac44e81-5791-4a84-b985-b8e623b31c96")
+		(property "Reference" "SA2"
+			(at 252.73 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Value" "SW_Rotary_1x4_MP"
+			(at 252.73 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rotary switch 1x4, SP4T with mount point"
+			(at 252.73 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 252.73 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "3=+ 5=-"
+			(at 252.73 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "r=0.01"
+			(at 252.73 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "bf7b2649-c729-4d5f-a417-2a39d6d6f478")
+		)
+		(pin "4"
+			(uuid "c0591d22-1029-407d-a9a1-d017e84eb800")
+		)
+		(pin "MP"
+			(uuid "eecea4b2-c22e-46ed-a3df-278c8b4157c9")
+		)
+		(pin "2"
+			(uuid "1f7d89aa-52b8-41d9-9a95-ce712e76ee6c")
+		)
+		(pin "1"
+			(uuid "11aa34a7-abea-4cea-8352-db7ac1664967")
+		)
+		(pin "3"
+			(uuid "e3854be9-df61-450e-bfad-80ed4a9ba4d8")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "SA2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device_GOST:R")
 		(at 50.8 68.58 0)
 		(unit 1)
@@ -6626,9 +7083,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "18k"
 			(at 50.8 63.5 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6702,110 +7158,6 @@
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 331.47 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e16c94c-8fc1-49fd-af6e-41226b702b9e")
-		(property "Reference" "VD5"
-			(at 335.28 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VD"
-			(at 326.39 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 331.47 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 331.47 59.7408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 331.47 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 331.47 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 331.47 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc2230dd-36c1-4ba9-8210-440671c26b86")
-		)
-		(pin "2"
-			(uuid "dbcc723e-c402-4dd9-9085-06a20d34966d")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD5")
 					(unit 1)
 				)
 			)
@@ -6922,6 +7274,17 @@
 				)
 			)
 		)
+		(property "Sim.Params" "GAIN=100k"
+			(at 69.85 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "8b5e68d6-fc84-43a9-9b72-2ffee18afae4")
 		)
@@ -6947,8 +7310,123 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:D")
+		(at 331.47 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f7e0142-b075-4644-b2f9-707fae68f7bd")
+		(property "Reference" "D4"
+			(at 334.01 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 334.01 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 331.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c8b6217b-f861-456d-897b-12b1a73cc0d9")
+		)
+		(pin "1"
+			(uuid "54bf265f-6e63-4cb5-b341-e9e57c28c70d")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
-		(at 157.48 97.79 0)
+		(at 152.4 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6959,7 +7437,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ffd467e-e160-46de-83b4-1097ff209a92")
 		(property "Reference" "#PWR09"
-			(at 157.48 104.14 0)
+			(at 152.4 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6970,7 +7448,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 157.48 101.6 0)
+			(at 152.4 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +7459,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 97.79 0)
+			(at 152.4 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6992,7 +7470,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 97.79 0)
+			(at 152.4 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7003,7 +7481,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 157.48 97.79 0)
+			(at 152.4 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7026,6 +7504,152 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:OPAMP")
+		(at 308.61 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "404bbc1e-bf49-47b4-baf4-b504dc62bd6f")
+		(property "Reference" "DA5"
+			(at 317.5 175.9386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Value" "${SIM.PARAMS}"
+			(at 317.5 177.8436 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Description" "Operational amplifier, single"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Params" "GAIN=100k"
+			(at 308.61 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "068dfce7-998e-45d1-bfa3-ebbb437433ea")
+		)
+		(pin "4"
+			(uuid "8bf08eb8-e31f-4210-8152-8f4e5487ac3c")
+		)
+		(pin "5"
+			(uuid "8d5987c3-cbc0-4375-b251-6c7351485ca5")
+		)
+		(pin "2"
+			(uuid "0bd37cdc-00f3-43b5-98ff-684f95ca5b35")
+		)
+		(pin "1"
+			(uuid "6f7d90c9-9b2e-4a28-ae03-47c90d814e82")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "DA5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device_GOST:C")
 		(at 222.25 92.71 0)
 		(mirror y)
@@ -7037,7 +7661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "439cacdc-5ba6-43f2-8ad2-87596fd272db")
-		(property "Reference" "C?"
+		(property "Reference" "C3"
 			(at 227.33 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +7674,6 @@
 		)
 		(property "Value" "100n"
 			(at 227.33 94.615 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7124,7 +7747,7 @@
 		(instances
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "C?")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7132,7 +7755,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 176.53 73.66 0)
+		(at 167.64 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7143,7 +7766,7 @@
 		(fields_autoplaced yes)
 		(uuid "477a5986-cf73-4c30-9ddb-e85737826e5c")
 		(property "Reference" "#PWR010"
-			(at 176.53 77.47 0)
+			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,7 +7777,7 @@
 			)
 		)
 		(property "Value" "+E"
-			(at 176.53 68.58 0)
+			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +7788,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 73.66 0)
+			(at 167.64 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,7 +7799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 73.66 0)
+			(at 167.64 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7187,7 +7810,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 176.53 73.66 0)
+			(at 167.64 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,8 +7967,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:OPAMP")
-		(at 308.61 180.34 0)
+		(lib_id "Device_GOST:R")
+		(at 331.47 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7354,9 +7977,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4a7ef017-0057-473d-8259-a028d2aed977")
-		(property "Reference" "DA5"
-			(at 317.5 175.9386 0)
+		(uuid "4e219c61-a86d-4371-b301-8f81ec6c2637")
+		(property "Reference" "R30"
+			(at 331.47 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7365,9 +7988,8 @@
 				)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
-			(at 317.5 177.8436 0)
-			(hide yes)
+		(property "Value" "1k"
+			(at 331.47 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7377,7 +7999,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 308.61 180.34 0)
+			(at 328.93 179.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7387,8 +8009,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
-			(at 308.61 180.34 0)
+		(property "Datasheet" ""
+			(at 332.105 184.785 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7398,8 +8020,8 @@
 				)
 			)
 		)
-		(property "Description" "Operational amplifier, single"
-			(at 308.61 180.34 0)
+		(property "Description" ""
+			(at 331.47 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7409,8 +8031,8 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-			(at 308.61 180.34 0)
+		(property "Sim.Device" "R"
+			(at 331.47 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7420,20 +8042,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SUBCKT"
-			(at 308.61 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 308.61 180.34 0)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 331.47 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7442,37 +8052,17 @@
 					(size 2.5 2.5)
 				)
 			)
-		)
-		(property "Sim.Name" "kicad_builtin_opamp"
-			(at 308.61 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "c305774f-d9d5-447f-8b5a-66a77ef0c59e")
-		)
-		(pin "4"
-			(uuid "d020a12a-e0af-491c-b87d-5245e74b6142")
-		)
-		(pin "5"
-			(uuid "adf7b720-d686-462c-b670-09cf1754d132")
-		)
-		(pin "2"
-			(uuid "4b840071-3c47-483f-859d-0e6f01781b78")
 		)
 		(pin "1"
-			(uuid "15c4632e-5d7c-43ac-8540-a52b8d031445")
+			(uuid "c69bab92-1747-4aeb-afae-3f7a692bef64")
+		)
+		(pin "2"
+			(uuid "764745c0-7f37-4e68-97e1-4299600b2635")
 		)
 		(instances
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "DA5")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7581,7 +8171,6 @@
 		)
 		(property "Value" "10k"
 			(at 314.96 210.82 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7682,9 +8271,8 @@
 				)
 			)
 		)
-		(property "Value" "5k"
+		(property "Value" "51k"
 			(at 115.57 100.33 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7844,7 +8432,7 @@
 	)
 	(symbol
 		(lib_id "power:VEE")
-		(at 176.53 88.9 180)
+		(at 167.64 88.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7855,7 +8443,7 @@
 		(fields_autoplaced yes)
 		(uuid "5213658b-85ae-42be-8bd5-4768169e0bf1")
 		(property "Reference" "#PWR011"
-			(at 176.53 85.09 0)
+			(at 167.64 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,7 +8454,7 @@
 			)
 		)
 		(property "Value" "-E"
-			(at 176.53 93.98 0)
+			(at 167.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +8465,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 88.9 0)
+			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7888,7 +8476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 88.9 0)
+			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7899,7 +8487,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VEE\""
-			(at 176.53 88.9 0)
+			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7933,7 +8521,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53514c61-0033-4e69-b160-6417e2bfc26f")
-		(property "Reference" "C?"
+		(property "Reference" "C4"
 			(at 210.82 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7946,7 +8534,6 @@
 		)
 		(property "Value" "1u"
 			(at 210.82 94.615 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8020,7 +8607,7 @@
 		(instances
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "C?")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8028,7 +8615,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 151.13 218.44 0)
+		(at 146.05 218.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8039,7 +8626,7 @@
 		(fields_autoplaced yes)
 		(uuid "53d7a8a5-5063-4ab1-82b6-ef9bfa5c6494")
 		(property "Reference" "#PWR08"
-			(at 151.13 224.79 0)
+			(at 146.05 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8050,7 +8637,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 151.13 222.25 0)
+			(at 146.05 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8061,7 +8648,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 218.44 0)
+			(at 146.05 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8072,7 +8659,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 218.44 0)
+			(at 146.05 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8083,7 +8670,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 151.13 218.44 0)
+			(at 146.05 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,7 +8694,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R_POT1")
-		(at 232.41 215.9 180)
+		(at 219.71 215.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8118,7 +8705,7 @@
 		(fields_autoplaced yes)
 		(uuid "54617073-a08b-4461-9623-13f6613ebdfa")
 		(property "Reference" "R11"
-			(at 232.41 207.01 0)
+			(at 219.71 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8127,9 +8714,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 232.41 210.82 0)
-			(hide yes)
+		(property "Value" "51k"
+			(at 219.71 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8139,7 +8725,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 216.535 0)
+			(at 222.25 216.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +8736,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.775 211.455 0)
+			(at 219.075 211.455 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +8747,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 215.9 0)
+			(at 219.71 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8172,7 +8758,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 232.41 215.9 0)
+			(at 219.71 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,7 +8769,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 232.41 215.9 0)
+			(at 219.71 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8194,13 +8780,24 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 232.41 215.9 0)
+			(at 219.71 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Params" "pos=0.2"
+			(at 219.71 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8245,9 +8842,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "697k"
 			(at 314.96 113.665 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8329,7 +8925,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 271.78 195.58 90)
+		(at 280.67 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8340,7 +8936,7 @@
 		(fields_autoplaced yes)
 		(uuid "599dcbe0-1011-43ac-90f2-abb04dfa18cc")
 		(property "Reference" "R14"
-			(at 275.59 193.675 90)
+			(at 284.48 193.675 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8351,8 +8947,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 275.59 197.485 90)
-			(hide yes)
+			(at 284.48 197.485 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8363,7 +8958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.145 198.12 0)
+			(at 280.035 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8374,7 +8969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.225 194.945 0)
+			(at 285.115 194.945 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8385,7 +8980,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 271.78 195.58 0)
+			(at 280.67 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8396,7 +8991,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 271.78 195.58 0)
+			(at 280.67 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8407,7 +9002,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 271.78 195.58 0)
+			(at 280.67 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8692,7 +9287,6 @@
 		)
 		(property "Value" "100"
 			(at 231.14 69.85 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8773,7 +9367,7 @@
 	)
 	(symbol
 		(lib_id "power:VEE")
-		(at 228.6 195.58 180)
+		(at 215.9 195.58 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8784,7 +9378,7 @@
 		(fields_autoplaced yes)
 		(uuid "7902d2bb-f281-4c69-be4b-30fc4b3afeb7")
 		(property "Reference" "#PWR014"
-			(at 228.6 191.77 0)
+			(at 215.9 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8795,7 +9389,7 @@
 			)
 		)
 		(property "Value" "-E"
-			(at 228.6 200.66 0)
+			(at 215.9 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8806,7 +9400,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 195.58 0)
+			(at 215.9 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8817,7 +9411,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 195.58 0)
+			(at 215.9 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8828,7 +9422,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VEE\""
-			(at 228.6 195.58 0)
+			(at 215.9 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,6 +9439,121 @@
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:D")
+		(at 295.91 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7cac55fe-7f8b-45bb-943f-60175a5e794e")
+		(property "Reference" "D2"
+			(at 298.45 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 298.45 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 295.91 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "16afc306-0c17-4bf1-a128-51a43103357c")
+		)
+		(pin "1"
+			(uuid "50d6f618-7050-4ec7-a83f-58a521307da0")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -8930,6 +9639,152 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:OPAMP")
+		(at 170.18 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8066e4cc-24ce-4647-9cbc-153ff3ed6703")
+		(property "Reference" "DA2"
+			(at 179.07 76.8786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Value" "${SIM.PARAMS}"
+			(at 179.07 78.7836 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Description" "Operational amplifier, single"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Params" "GAIN=100k"
+			(at 170.18 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "afa10800-cc20-4101-acab-a1dde00a2a12")
+		)
+		(pin "4"
+			(uuid "07bc965f-cd92-4222-8402-2ec71fc7ab37")
+		)
+		(pin "5"
+			(uuid "488ce7af-f78a-4952-a676-377820684dc4")
+		)
+		(pin "2"
+			(uuid "4c8ff51e-0e5d-4794-b871-fe0fedc91bd2")
+		)
+		(pin "1"
+			(uuid "7b5be8c3-8e5e-464d-a896-bcd2ff0bb9bb")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "DA2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device_GOST:R")
 		(at 346.71 44.45 90)
 		(unit 1)
@@ -8952,9 +9807,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "96.24k"
 			(at 350.52 46.355 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9035,6 +9889,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:D")
+		(at 361.95 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ad46c00-0b03-4367-9614-40c4c3b79f4f")
+		(property "Reference" "D6"
+			(at 364.49 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 364.49 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 361.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "52ba7f40-57a4-4cbc-a7f1-414d562ed915")
+		)
+		(pin "1"
+			(uuid "6dacfb39-a10c-4fa3-84f3-2f735193005c")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device_GOST:R")
 		(at 346.71 62.23 90)
 		(unit 1)
@@ -9057,9 +10026,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "35.27k"
 			(at 350.52 64.135 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9140,8 +10108,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 295.91 93.98 270)
+		(lib_id "Simulation_SPICE:D")
+		(at 331.47 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9150,31 +10118,146 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "92e0b6d0-5323-4755-a48a-377868c6847a")
-		(property "Reference" "VD4"
-			(at 299.72 93.98 90)
+		(uuid "8f028523-858a-47aa-bcef-ed08384376b2")
+		(property "Reference" "D3"
+			(at 334.01 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.5 2.5)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Value" "VD"
-			(at 290.83 93.98 0)
+		(property "Value" "D"
+			(at 334.01 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 2.5 2.5)
+					(size 1.27 1.27)
 				)
 			)
 		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 331.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 331.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 331.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 331.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 331.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e531787-738a-4f46-a3b2-8747864a32b3")
+		)
+		(pin "1"
+			(uuid "380ea4d7-b950-4a97-93de-f3a72ba40304")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device_GOST:C")
+		(at 251.46 92.71 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a91f936-9bee-422a-853d-e41d568a00a7")
+		(property "Reference" "C1"
+			(at 256.54 90.805 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1n"
+			(at 256.54 94.615 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" ""
-			(at 295.91 91.4908 0)
+			(at 253.365 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,7 +10268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 91.4908 0)
+			(at 250.825 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9196,7 +10279,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 295.91 93.98 0)
+			(at 251.46 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9206,8 +10289,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "D"
-			(at 295.91 93.98 0)
+		(property "Sim.Device" "C"
+			(at 251.46 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,8 +10300,8 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 295.91 93.98 0)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 251.46 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9229,15 +10312,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1afd179-e36e-4225-b0e9-a9003bab0044")
+			(uuid "63b30cca-f0fe-4065-9998-a785d5118ecd")
 		)
 		(pin "2"
-			(uuid "e7ba458e-b41e-4071-a6a6-37f3536aecde")
+			(uuid "1532779f-9b15-4733-a612-1709e8827ccb")
 		)
 		(instances
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -9266,9 +10349,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12.71k"
 			(at 381 113.665 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9371,9 +10453,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "35.27k"
 			(at 350.52 95.885 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9476,9 +10557,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "697k"
 			(at 314.96 46.355 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9660,9 +10740,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "7.44k"
 			(at 381 95.885 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9844,9 +10923,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 99.06 200.025 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10007,7 +11085,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:VT_PNP_BCE")
-		(at 331.47 189.23 0)
+		(at 336.55 194.31 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10019,7 +11097,7 @@
 		(fields_autoplaced yes)
 		(uuid "bc1888ce-694f-4403-8533-1254a5ed0ea8")
 		(property "Reference" "VT2"
-			(at 339.09 189.23 0)
+			(at 344.17 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10030,7 +11108,7 @@
 			)
 		)
 		(property "Value" "VT_PNP_BCE"
-			(at 331.47 176.53 0)
+			(at 344.17 196.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10038,10 +11116,11 @@
 				(font
 					(size 2.0066 2.0066)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 332.2828 189.23 0)
+			(at 337.3628 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10052,7 +11131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 332.2828 189.23 0)
+			(at 337.3628 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10063,7 +11142,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 331.47 189.23 0)
+			(at 336.55 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10074,7 +11153,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 331.47 189.23 0)
+			(at 336.55 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10085,7 +11164,7 @@
 			)
 		)
 		(property "Sim.Type" "VBIC"
-			(at 331.47 189.23 0)
+			(at 336.55 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10096,7 +11175,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=C 3=E"
-			(at 331.47 189.23 0)
+			(at 336.55 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10125,110 +11204,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 331.47 93.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc47b246-19e9-401b-9763-112e2c56d331")
-		(property "Reference" "VD6"
-			(at 335.28 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VD"
-			(at 326.39 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 331.47 91.4908 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 331.47 91.4908 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 331.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 331.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 331.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1131b16a-323d-4b45-9889-3f81db39dfd6")
-		)
-		(pin "2"
-			(uuid "7fae04c0-27b5-4aee-90dd-e4ae0acb22bb")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device_GOST:R_POT1")
 		(at 213.36 74.93 180)
 		(unit 1)
@@ -10250,9 +11225,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1.1k"
 			(at 213.36 69.85 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10327,6 +11301,17 @@
 				)
 			)
 		)
+		(property "Sim.Params" "pos=0"
+			(at 213.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16aaf6cd-8fed-4b70-a6cd-5ae10d26b62e")
 		)
@@ -10368,9 +11353,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "96.24k"
 			(at 350.52 113.665 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10452,7 +11436,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 271.78 160.02 90)
+		(at 280.67 160.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10463,7 +11447,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1aa4f02-5cd8-40db-9d81-ca01607a7126")
 		(property "Reference" "R12"
-			(at 275.59 158.115 90)
+			(at 284.48 158.115 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10474,8 +11458,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 275.59 161.925 90)
-			(hide yes)
+			(at 284.48 161.925 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10486,7 +11469,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.145 162.56 0)
+			(at 280.035 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10497,7 +11480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.225 159.385 0)
+			(at 285.115 159.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10508,7 +11491,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 271.78 160.02 0)
+			(at 280.67 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10519,7 +11502,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 271.78 160.02 0)
+			(at 280.67 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10530,7 +11513,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 271.78 160.02 0)
+			(at 280.67 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10556,8 +11539,123 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:D")
+		(at 295.91 59.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c75f1055-2a73-4088-8219-efb5a1b6b592")
+		(property "Reference" "D1"
+			(at 298.45 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 298.45 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode for simulation or PCB"
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "rs=50m cjo=10p"
+			(at 295.91 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1f9dbc1d-a88e-4e6a-8689-054a964dbe9f")
+		)
+		(pin "1"
+			(uuid "29f5388d-946c-416a-ad0e-b3bb4cb3b341")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VEE")
-		(at 271.78 204.47 180)
+		(at 280.67 204.47 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10568,7 +11666,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7bad220-94f5-491b-9291-ea641d96b0eb")
 		(property "Reference" "#PWR019"
-			(at 271.78 200.66 0)
+			(at 280.67 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10579,7 +11677,7 @@
 			)
 		)
 		(property "Value" "-E"
-			(at 271.78 209.55 0)
+			(at 280.67 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10590,7 +11688,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 204.47 0)
+			(at 280.67 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10601,7 +11699,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 204.47 0)
+			(at 280.67 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10612,7 +11710,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VEE\""
-			(at 271.78 204.47 0)
+			(at 280.67 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10714,110 +11812,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device_GOST:VD")
-		(at 361.95 93.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd98e5f3-8438-4107-9a8f-2656d5526554")
-		(property "Reference" "VD8"
-			(at 365.76 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VD"
-			(at 356.87 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 361.95 91.4908 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 361.95 91.4908 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 361.95 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 361.95 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=K"
-			(at 361.95 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d36b6013-f807-41e2-b733-94c831e46908")
-		)
-		(pin "2"
-			(uuid "783ec261-f653-4ea7-9d57-bb72bcf482bc")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "VD8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device_GOST:R")
 		(at 377.19 44.45 90)
 		(unit 1)
@@ -10840,9 +11834,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12.71k"
 			(at 381 46.355 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10947,7 +11940,6 @@
 		)
 		(property "Value" "15"
 			(at 110.49 256.5127 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11034,6 +12026,152 @@
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
 					(reference "V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:OPAMP")
+		(at 247.65 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf94b131-f015-47d5-8a7b-d8c449acb8a9")
+		(property "Reference" "DA4"
+			(at 256.54 67.9886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Value" "${SIM.PARAMS}"
+			(at 256.54 69.8936 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Description" "Operational amplifier, single"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Params" "GAIN=100k"
+			(at 247.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "589e6657-fcfe-420c-bfce-3bf64f8fdb5b")
+		)
+		(pin "4"
+			(uuid "a53ce6e3-b9ef-43f8-bf15-95934276709e")
+		)
+		(pin "5"
+			(uuid "dec5e347-87be-441e-a111-7ea5c6519edd")
+		)
+		(pin "2"
+			(uuid "4bb37def-8c8c-4063-ae11-02b298f4e5ef")
+		)
+		(pin "1"
+			(uuid "29da1e30-629f-4ed7-bd1c-cb71b24365df")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "DA4")
 					(unit 1)
 				)
 			)
@@ -11131,7 +12269,7 @@
 		(fields_autoplaced yes)
 		(uuid "d400b313-cafd-4f13-ac44-1ace9e5ed64a")
 		(property "Reference" "VD1"
-			(at 110.49 58.42 0)
+			(at 110.49 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11141,8 +12279,7 @@
 			)
 		)
 		(property "Value" "VD"
-			(at 110.49 69.85 0)
-			(hide yes)
+			(at 110.49 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11322,9 +12459,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 287.02 72.39 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11484,7 +12620,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 228.6 180.34 0)
+		(at 215.9 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11495,7 +12631,7 @@
 		(fields_autoplaced yes)
 		(uuid "de8a32c3-05e4-4cc0-a501-6b8c088c38d5")
 		(property "Reference" "#PWR013"
-			(at 228.6 184.15 0)
+			(at 215.9 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11506,7 +12642,7 @@
 			)
 		)
 		(property "Value" "+E"
-			(at 228.6 175.26 0)
+			(at 215.9 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11517,7 +12653,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 180.34 0)
+			(at 215.9 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11528,7 +12664,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 180.34 0)
+			(at 215.9 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11539,7 +12675,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 228.6 180.34 0)
+			(at 215.9 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11583,9 +12719,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 71.12 63.5 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11666,7 +12801,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R_POT1")
-		(at 271.78 177.8 270)
+		(at 280.67 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11677,7 +12812,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb02ffd7-d21b-42e0-8dbb-4f99caffe834")
 		(property "Reference" "R13"
-			(at 267.97 175.895 90)
+			(at 276.86 175.895 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11688,8 +12823,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 267.97 179.705 90)
-			(hide yes)
+			(at 276.86 179.705 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11700,7 +12834,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 272.415 175.26 0)
+			(at 281.305 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +12845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.335 178.435 0)
+			(at 276.225 178.435 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +12856,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 271.78 177.8 0)
+			(at 280.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11733,7 +12867,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 271.78 177.8 0)
+			(at 280.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11744,7 +12878,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 271.78 177.8 0)
+			(at 280.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11755,7 +12889,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 271.78 177.8 0)
+			(at 280.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11765,8 +12899,8 @@
 				)
 			)
 		)
-		(property "Sim.Params" "pos=0.25"
-			(at 271.78 177.8 0)
+		(property "Sim.Params" "pos=0.3"
+			(at 280.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11807,7 +12941,7 @@
 		(fields_autoplaced yes)
 		(uuid "ebc1a9b9-450c-46e7-ba0b-62aa166d99c5")
 		(property "Reference" "VD2"
-			(at 110.49 81.28 0)
+			(at 110.49 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11817,8 +12951,7 @@
 			)
 		)
 		(property "Value" "VD"
-			(at 110.49 82.55 0)
-			(hide yes)
+			(at 110.49 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11892,6 +13025,152 @@
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
 					(reference "VD2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:OPAMP")
+		(at 218.44 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed0219ae-1ddb-4f73-b0b2-16b63cae5c91")
+		(property "Reference" "DA3"
+			(at 227.33 183.5586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Value" "${SIM.PARAMS}"
+			(at 227.33 185.4636 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Description" "Operational amplifier, single"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+			)
+		)
+		(property "Sim.Params" "GAIN=100k"
+			(at 218.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1aa41556-45fc-45fa-9349-2d20851f4430")
+		)
+		(pin "4"
+			(uuid "f4e4131b-83f3-4b07-afdc-71739d890d4a")
+		)
+		(pin "5"
+			(uuid "880a6eec-dabf-4502-bc9f-0485e38dabaa")
+		)
+		(pin "2"
+			(uuid "9375d3b3-8456-4fc2-8fec-7add30735f77")
+		)
+		(pin "1"
+			(uuid "cacc0096-07b0-40d9-b72b-07e270a1ad92")
+		)
+		(instances
+			(project "Генератор сигналов"
+				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
+					(reference "DA3")
 					(unit 1)
 				)
 			)
@@ -12159,7 +13438,6 @@
 		)
 		(property "Value" "10k"
 			(at 40.64 200.025 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12241,7 +13519,7 @@
 	)
 	(symbol
 		(lib_id "power:VEE")
-		(at 335.28 198.12 180)
+		(at 340.36 203.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12252,7 +13530,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1982c42-1899-4879-ae37-f771624c067e")
 		(property "Reference" "#PWR027"
-			(at 335.28 194.31 0)
+			(at 340.36 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12263,7 +13541,7 @@
 			)
 		)
 		(property "Value" "-E"
-			(at 335.28 203.2 0)
+			(at 340.36 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12274,7 +13552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 335.28 198.12 0)
+			(at 340.36 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12285,7 +13563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 198.12 0)
+			(at 340.36 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12296,7 +13574,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VEE\""
-			(at 335.28 198.12 0)
+			(at 340.36 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12399,7 +13677,7 @@
 	)
 	(symbol
 		(lib_id "Device_GOST:R")
-		(at 157.48 88.9 90)
+		(at 152.4 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12410,7 +13688,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3eed503-785e-4943-9904-9a0aabac476c")
 		(property "Reference" "R7"
-			(at 161.29 86.995 90)
+			(at 156.21 86.995 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12421,8 +13699,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 161.29 90.805 90)
-			(hide yes)
+			(at 156.21 90.805 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12433,7 +13710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.845 91.44 0)
+			(at 151.765 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12444,7 +13721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.925 88.265 0)
+			(at 156.845 88.265 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +13732,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 88.9 0)
+			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +13743,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 157.48 88.9 0)
+			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12477,7 +13754,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 157.48 88.9 0)
+			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12525,9 +13802,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 119.38 78.105 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12603,7 +13879,7 @@
 				)
 			)
 		)
-		(property "Sim.Params" "pos=0.25"
+		(property "Sim.Params" "pos=0.1"
 			(at 123.19 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12627,276 +13903,6 @@
 			(project "Генератор сигналов"
 				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:OPAMP")
-		(at 231.14 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7863bf9-57e5-4044-b10b-f5def59799d4")
-		(property "Reference" "DA3"
-			(at 240.03 183.5586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Value" "${SIM.PARAMS}"
-			(at 240.03 185.4636 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" "Operational amplifier, single"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Name" "kicad_builtin_opamp"
-			(at 231.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "ea49f23c-67c8-4648-a2a4-08a232287a8e")
-		)
-		(pin "4"
-			(uuid "e2464fdb-8f37-4180-a61a-fb1b15765c1c")
-		)
-		(pin "5"
-			(uuid "a52b7fa2-ca56-4e57-b979-c1987e5851f6")
-		)
-		(pin "2"
-			(uuid "ad2517fb-0ed4-47aa-ac36-6bcbf7699413")
-		)
-		(pin "1"
-			(uuid "00192756-03df-4bef-941b-d548b88e0c5a")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "DA3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:OPAMP")
-		(at 247.65 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fbc0b9e0-5b77-46d6-8ca7-d5c60c233567")
-		(property "Reference" "DA4"
-			(at 256.54 67.9886 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Value" "${SIM.PARAMS}"
-			(at 256.54 69.8936 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Description" "Operational amplifier, single"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Library" "${KICAD8_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(property "Sim.Name" "kicad_builtin_opamp"
-			(at 247.65 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.5 2.5)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "261b46da-58eb-479a-b0f7-904645cefabc")
-		)
-		(pin "4"
-			(uuid "ede1ebf4-a764-4c66-9e54-39f494bc0c3b")
-		)
-		(pin "5"
-			(uuid "4405450d-470a-487c-9c9d-893bb7a83c6a")
-		)
-		(pin "2"
-			(uuid "a2f6145c-e88a-486d-b662-548f197489a9")
-		)
-		(pin "1"
-			(uuid "a81517fa-b67e-479f-ae00-213415804c26")
-		)
-		(instances
-			(project "Генератор сигналов"
-				(path "/8497c887-805c-408a-b7c0-eb2a41a18869"
-					(reference "DA4")
 					(unit 1)
 				)
 			)

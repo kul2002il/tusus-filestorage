@@ -54,7 +54,7 @@ $ #template.printVarFormula(scope.минимумНаВходеИнтеграто
   "t_'раст'",
   source: "(-2 * амплитудаТреугольникаВар * CинтВар * RинтВар) / минимумНаВходеИнтегратораВар = (-2 * амплитудаТреугольникаВар * CинтВар * RинтВар ) / (- sourceVar + DмVar) * (RмVar + RнVar) / RнVar"
 )
-$ #template.printVarFormula(scope.времяНарастания). $
+$ #template.printVarFormula(scope.времяНарастания). $ <формула_моего_времени_нарастания>
 
 #let scope = template.calcVar(
   scope,
